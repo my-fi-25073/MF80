@@ -6785,7 +6785,7 @@
 		(uuid "2646eac8-9998-4c74-9f4f-f519ea8b28b4")
 	)
 	(rectangle
-		(start 294.64 124.46)
+		(start 284.48 124.46)
 		(end 335.28 147.32)
 		(stroke
 			(width 0)
@@ -6797,7 +6797,7 @@
 		(uuid "2838256f-ea89-47a1-ada5-36ebe9c3f8d2")
 	)
 	(rectangle
-		(start 30.48 101.6)
+		(start 24.13 101.6)
 		(end 71.12 124.46)
 		(stroke
 			(width 0)
@@ -6929,18 +6929,6 @@
 		(uuid "3e37af1f-3d20-4c38-aaf5-6930c6731eb2")
 	)
 	(rectangle
-		(start 381 55.88)
-		(end 401.32 78.74)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "41eb7d9e-be33-44aa-af78-86b55883b239")
-	)
-	(rectangle
 		(start 54.61 180.34)
 		(end 125.73 284.48)
 		(stroke
@@ -6978,7 +6966,7 @@
 	)
 	(rectangle
 		(start 340.36 27.94)
-		(end 381 50.8)
+		(end 360.68 50.8)
 		(stroke
 			(width 0)
 			(type default)
@@ -7325,7 +7313,7 @@
 		(uuid "8ed5147b-2426-476f-8df9-abd4fac507df")
 	)
 	(rectangle
-		(start 381 27.94)
+		(start 360.68 27.94)
 		(end 401.32 50.8)
 		(stroke
 			(width 0)
@@ -7734,7 +7722,7 @@
 	)
 	(rectangle
 		(start 294.64 55.88)
-		(end 335.28 78.74)
+		(end 337.82 78.74)
 		(stroke
 			(width 0)
 			(type default)
@@ -7830,7 +7818,7 @@
 	)
 	(rectangle
 		(start 360.68 55.88)
-		(end 381 78.74)
+		(end 401.32 78.74)
 		(stroke
 			(width 0)
 			(type default)
@@ -8181,10 +8169,16 @@
 		(uuid "09ef6f46-a508-4fde-bc58-f1341c678c03")
 	)
 	(junction
-		(at 325.12 137.16)
+		(at 304.8 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0afdf4ab-1ed1-4ab8-a1cb-3d6da09e5a75")
+	)
+	(junction
+		(at 299.72 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af6e2319-a7a9-5b7b-8000-fecad89d177e")
 	)
 	(junction
 		(at 101.6 99.06)
@@ -8223,12 +8217,6 @@
 		(uuid "142a2bf9-c815-446a-802c-320bb7fd19a0")
 	)
 	(junction
-		(at 96.52 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "146f2c91-7f3a-40ca-95e3-8ec38acb6028")
-	)
-	(junction
 		(at 156.21 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8241,7 +8229,7 @@
 		(uuid "1559534a-21b5-49db-b707-76e863385737")
 	)
 	(junction
-		(at 48.26 114.3)
+		(at 40.64 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "158a27b7-406a-468c-8fd5-4890736420f1")
@@ -8271,12 +8259,6 @@
 		(uuid "17dc0c49-663f-4bce-a885-1aa092f8d788")
 	)
 	(junction
-		(at 256.54 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "18920613-d025-4fa6-85c8-b019a6ad345f")
-	)
-	(junction
 		(at 198.12 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8293,12 +8275,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1978f005-3c57-4d01-ab0e-62011d062c45")
-	)
-	(junction
-		(at 137.16 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1b722157-d460-4d92-9fe2-c6505584fca1")
 	)
 	(junction
 		(at 177.8 35.56)
@@ -8319,28 +8295,10 @@
 		(uuid "1f52cd93-9d73-44d0-a794-ab003f796882")
 	)
 	(junction
-		(at 46.99 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2087bc2a-be0a-49fd-98b2-176f69b3dc2e")
-	)
-	(junction
-		(at 391.16 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "22687950-a47b-4fb6-88d8-0d8ef5921014")
-	)
-	(junction
 		(at 243.84 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "23d69c7f-2f43-4e47-afc9-c9f8089febdc")
-	)
-	(junction
-		(at 223.52 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23ee5c42-21ca-48a9-91d9-793324a13e80")
 	)
 	(junction
 		(at 279.4 227.33)
@@ -8367,12 +8325,6 @@
 		(uuid "26ac6c21-7e2b-4f7b-b116-2635c5b4a5cb")
 	)
 	(junction
-		(at 218.44 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "27560196-1f03-4c86-abcb-30da88796583")
-	)
-	(junction
 		(at 325.12 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8385,10 +8337,10 @@
 		(uuid "2b4647ac-7fae-481a-b563-a32685412e5a")
 	)
 	(junction
-		(at 345.44 154.94)
+		(at 60.96 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2d1e8b01-4fe4-494d-8c49-93e015945019")
+		(uuid "2b8872e2-2db8-490f-968e-e9f540991548")
 	)
 	(junction
 		(at 35.56 132.08)
@@ -8481,12 +8433,6 @@
 		(uuid "3f67ce3c-f056-4ffa-b733-148f28141bf5")
 	)
 	(junction
-		(at 121.92 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "40fdbfb7-31d5-47e9-8148-8486eec0d4bf")
-	)
-	(junction
 		(at 40.64 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8553,7 +8499,7 @@
 		(uuid "4cee0472-1d21-4e50-84dc-9012c03afde2")
 	)
 	(junction
-		(at 48.26 121.92)
+		(at 40.64 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e225247-1092-4400-b68b-a848e0bbb85f")
@@ -8569,24 +8515,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f622155-b92b-41bf-b699-77d65b242559")
-	)
-	(junction
-		(at 67.31 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "506d21b6-5ce8-4970-9b7d-64bcafb5cffe")
-	)
-	(junction
-		(at 96.52 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "519048c3-2801-4b6e-9fd4-71a59edff9c3")
-	)
-	(junction
-		(at 137.16 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "51bab5bf-e08e-4d18-a81c-02f019cd1ade")
 	)
 	(junction
 		(at 284.48 121.92)
@@ -8605,12 +8533,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5516252d-7d8e-4034-a236-868e40188f29")
-	)
-	(junction
-		(at 391.16 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "59bcdd6a-acfe-40b0-8825-1946c63aff51")
 	)
 	(junction
 		(at 185.42 213.36)
@@ -8643,18 +8565,6 @@
 		(uuid "61a344a6-1f88-4d0b-8166-04e87c506fca")
 	)
 	(junction
-		(at 386.08 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6340dbf9-82a9-4894-b7f4-590fdca109da")
-	)
-	(junction
-		(at 35.56 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "63a1254b-77fd-4201-9dda-6dc1a9aea763")
-	)
-	(junction
 		(at 76.2 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8683,12 +8593,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "67e7a499-fa10-4144-8fc3-46b804d8b3e6")
-	)
-	(junction
-		(at 177.8 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "683d82df-e0dc-4358-acc7-7c4af3af0f56")
 	)
 	(junction
 		(at 146.05 186.69)
@@ -8811,6 +8715,12 @@
 		(uuid "7b41fd75-c410-427e-9ace-000000000037")
 	)
 	(junction
+		(at 370.84 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d854038-86e5-4b3b-b728-a2ca0aac7f37")
+	)
+	(junction
 		(at 370.84 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8841,12 +8751,6 @@
 		(uuid "8329e533-99ea-4450-b2b6-63450c2c9b8f")
 	)
 	(junction
-		(at 245.11 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86438fd8-4e1e-4231-8a86-93b6e1330743")
-	)
-	(junction
 		(at 279.4 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8871,10 +8775,10 @@
 		(uuid "87dcb2e2-0957-4ae4-8ab5-5ce565d909bf")
 	)
 	(junction
-		(at 370.84 144.78)
+		(at 60.96 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8bd2478a-1ae8-4bca-a4b3-1004a5cdac2e")
+		(uuid "88fcc3d9-2d14-488d-a30a-a80ae653dfda")
 	)
 	(junction
 		(at 284.48 260.35)
@@ -8925,46 +8829,16 @@
 		(uuid "9307c31f-ab78-4b95-bbff-15a4a5866093")
 	)
 	(junction
-		(at 238.76 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "93135488-d80c-408e-b256-5da90d66d6c1")
-	)
-	(junction
-		(at 157.48 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94e03657-76a0-4c8f-998e-8f1531daff07")
-	)
-	(junction
 		(at 76.2 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "966742d4-1cf0-4907-af67-a4e64511101f")
 	)
 	(junction
-		(at 101.6 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9792162f-0140-47bb-a858-19e821bcdf48")
-	)
-	(junction
-		(at 116.84 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "985ec49c-f66a-4e96-852d-d63784827b9a")
-	)
-	(junction
 		(at 162.56 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ab550fc-b036-4c6c-b823-70cf790f7fe0")
-	)
-	(junction
-		(at 218.44 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9e2b97e7-2bc9-4745-a80b-1226620bbca1")
 	)
 	(junction
 		(at 238.76 109.22)
@@ -9003,18 +8877,6 @@
 		(uuid "a55d01c3-46a4-4bf9-b25d-b5f11c981735")
 	)
 	(junction
-		(at 304.8 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a72c9244-9213-41a2-8542-51bb21ec11f0")
-	)
-	(junction
-		(at 391.16 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a885c1e2-c3ac-4fdf-907a-7e205dc59512")
-	)
-	(junction
 		(at 182.88 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9025,12 +8887,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa905db5-0a99-495b-a9f3-6ee75d026ce7")
-	)
-	(junction
-		(at 238.76 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ab41c101-67f9-466b-940a-45d2aa896845")
 	)
 	(junction
 		(at 304.8 99.06)
@@ -9045,18 +8901,6 @@
 		(uuid "abbb0acb-8bbd-4322-8943-f7d5c936c420")
 	)
 	(junction
-		(at 391.16 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "acd3d2f0-9284-4fe5-ae50-120430792608")
-	)
-	(junction
-		(at 60.96 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad6649d9-8d70-4781-acdd-8e93a37b98ec")
-	)
-	(junction
 		(at 345.44 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9067,12 +8911,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b060c691-33eb-4cdb-b6a0-ad94c341dea4")
-	)
-	(junction
-		(at 198.12 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b24c75c9-3f26-466e-8647-626ce048efd3")
 	)
 	(junction
 		(at 370.84 167.64)
@@ -9087,22 +8925,10 @@
 		(uuid "b43620c9-4d2b-4c7f-adb4-948afb4a5a95")
 	)
 	(junction
-		(at 256.54 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4f464a9-5fdf-47c9-8506-d06f04c81c45")
-	)
-	(junction
 		(at 223.52 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b5366a36-9292-47e9-ba25-af3fdba40066")
-	)
-	(junction
-		(at 365.76 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b6d2302a-1727-48ad-ae9f-d0de24d5941f")
 	)
 	(junction
 		(at 140.97 190.5)
@@ -9121,12 +8947,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b85ae98e-ed97-439a-897e-dfc0cb502757")
-	)
-	(junction
-		(at 116.84 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b98519cd-1ca0-4cdf-bbc2-86cff239c6c3")
 	)
 	(junction
 		(at 365.76 132.08)
@@ -9195,12 +9015,6 @@
 		(uuid "c56573c5-9e72-44fd-9f91-62d58f63adf1")
 	)
 	(junction
-		(at 189.23 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c5732a2f-f18f-42e2-aa5d-ff50e690a8bd")
-	)
-	(junction
 		(at 299.72 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9241,12 +9055,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca33e992-5d2e-47af-8e9f-8a7579ef232b")
-	)
-	(junction
-		(at 299.72 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca468377-edb6-4ed5-bba9-dfc27ca72ca6")
 	)
 	(junction
 		(at 121.92 76.2)
@@ -9315,12 +9123,6 @@
 		(uuid "d45d92f2-4caa-4753-b39a-186f4a9e70a5")
 	)
 	(junction
-		(at 142.24 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d46a6375-04bf-43ca-b235-e125b8768d96")
-	)
-	(junction
 		(at 243.84 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9333,13 +9135,7 @@
 		(uuid "d597a4fe-e24c-4d4d-b4e3-7860d6f25cad")
 	)
 	(junction
-		(at 46.99 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d72fe318-a39c-4a51-b791-6795c852f6cb")
-	)
-	(junction
-		(at 189.23 167.64)
+		(at 182.88 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7f8186e-5474-40f2-8125-0da1e963aca4")
@@ -9363,22 +9159,10 @@
 		(uuid "dad57068-b223-47a5-9b6f-46ec74a3a965")
 	)
 	(junction
-		(at 320.04 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "de67fae4-92b7-4730-b200-b0c8f046f0be")
-	)
-	(junction
 		(at 35.56 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e145482a-e985-4a09-9f6f-8f7179e823dd")
-	)
-	(junction
-		(at 299.72 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e18f7e01-e5f3-4669-8712-1e2efbf28baf")
 	)
 	(junction
 		(at 259.08 109.22)
@@ -9403,18 +9187,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5f31801-acfc-47dd-ad70-f1f46e3e3908")
-	)
-	(junction
-		(at 250.19 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6c2ad74-3057-4029-a8a9-717d2b003697")
-	)
-	(junction
-		(at 67.31 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6c9fb8e-ebe0-4621-a3df-3d085013d353")
 	)
 	(junction
 		(at 157.48 35.56)
@@ -9465,34 +9237,16 @@
 		(uuid "ee77ee85-48e6-47d1-85b4-54eecf7e2054")
 	)
 	(junction
-		(at 259.08 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "efed0cc4-7778-4a38-b515-7c5aed4607c2")
-	)
-	(junction
 		(at 279.4 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f1a42dca-57f0-4ded-813c-9d711fae152e")
 	)
 	(junction
-		(at 60.96 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f2d764d4-3bc3-4418-9aba-0910d29dbd6b")
-	)
-	(junction
 		(at 86.36 194.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f42441b8-478e-401e-b043-157564048e31")
-	)
-	(junction
-		(at 325.12 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f5128a49-894e-4ad6-8082-23987f5ea66d")
 	)
 	(junction
 		(at 223.52 76.2)
@@ -9507,16 +9261,16 @@
 		(uuid "f934c3b6-8403-407f-8e28-9e69848ecff6")
 	)
 	(junction
+		(at 40.64 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f93595e6-af34-4c97-b158-bbfcf4f2bbf8")
+	)
+	(junction
 		(at 203.2 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9431023-390c-48c5-9188-d23ace8952eb")
-	)
-	(junction
-		(at 55.88 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f9d8cf44-b55b-4e7b-bb21-265232151d04")
 	)
 	(junction
 		(at 55.88 86.36)
@@ -9594,16 +9348,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 154.94) (xy 116.84 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "019708f4-1931-4d90-aa71-cfbc375fb6e4")
-	)
-	(wire
-		(pts
 			(xy 284.48 121.92) (xy 304.8 121.92)
 		)
 		(stroke
@@ -9634,16 +9378,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 167.64) (xy 142.24 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "030834b7-3109-4e67-9e0e-ecae3437416f")
-	)
-	(wire
-		(pts
 			(xy 81.28 160.02) (xy 87.63 160.02)
 		)
 		(stroke
@@ -9654,16 +9388,6 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 48.26) (xy 405.13 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06f533ed-4e3c-4870-9ecc-827dda77d344")
-	)
-	(wire
-		(pts
 			(xy 375.92 204.47) (xy 381 204.47)
 		)
 		(stroke
@@ -9671,16 +9395,6 @@
 			(type default)
 		)
 		(uuid "0780bf5c-de83-43d1-b92d-f2299b35bba3")
-	)
-	(wire
-		(pts
-			(xy 218.44 132.08) (xy 218.44 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07abe72a-5395-4d21-935d-29a02ad4d240")
 	)
 	(wire
 		(pts
@@ -9884,6 +9598,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 63.5) (xy 375.92 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aae493d-ac33-401a-85ff-dd9d52def71c")
+	)
+	(wire
+		(pts
 			(xy 29.21 262.89) (xy 29.21 264.16)
 		)
 		(stroke
@@ -9984,7 +9708,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 35.56) (xy 365.76 35.56)
+			(xy 365.76 35.56) (xy 375.92 35.56)
 		)
 		(stroke
 			(width 0)
@@ -10004,23 +9728,13 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 121.92) (xy 48.26 121.92)
+			(xy 22.86 121.92) (xy 40.64 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "25c2748d-263d-4b2d-8608-da0b6f928b11")
-	)
-	(wire
-		(pts
-			(xy 137.16 154.94) (xy 137.16 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25fecf49-e142-4177-93d5-3c58011672f1")
 	)
 	(wire
 		(pts
@@ -10034,7 +9748,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 167.64) (xy 223.52 167.64)
+			(xy 182.88 167.64) (xy 284.48 167.64)
 		)
 		(stroke
 			(width 0)
@@ -10054,23 +9768,13 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 40.64) (xy 370.84 40.64)
+			(xy 370.84 40.64) (xy 381 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "27ca9d4d-0de4-4326-84f3-0119fde62d54")
-	)
-	(wire
-		(pts
-			(xy 198.12 132.08) (xy 198.12 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2896db8f-3cd1-46e3-8678-0c6aef6939ce")
 	)
 	(wire
 		(pts
@@ -10081,16 +9785,6 @@
 			(type default)
 		)
 		(uuid "28bec369-a554-47bb-9e92-0ec1ece3aef7")
-	)
-	(wire
-		(pts
-			(xy 256.54 167.64) (xy 284.48 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "290e99dc-eb81-41dc-83ed-a10239ec3774")
 	)
 	(wire
 		(pts
@@ -10124,16 +9818,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 132.08) (xy 137.16 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ea23e5a-5056-4da1-8b73-604ec9d674f1")
-	)
-	(wire
-		(pts
 			(xy 320.04 63.5) (xy 320.04 86.36)
 		)
 		(stroke
@@ -10161,16 +9845,6 @@
 			(type default)
 		)
 		(uuid "2f7d61c8-1bfe-4443-96ce-49560c6a7cd9")
-	)
-	(wire
-		(pts
-			(xy 391.16 167.64) (xy 405.13 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fca15b7-51ba-4b1f-9434-82b8364d4a18")
 	)
 	(wire
 		(pts
@@ -10204,7 +9878,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 144.78) (xy 46.99 144.78)
+			(xy 26.67 144.78) (xy 40.64 144.78)
 		)
 		(stroke
 			(width 0)
@@ -10294,7 +9968,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 132.08) (xy 55.88 132.08)
+			(xy 55.88 132.08) (xy 64.77 132.08)
 		)
 		(stroke
 			(width 0)
@@ -10314,7 +9988,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 121.92) (xy 81.28 121.92)
+			(xy 40.64 121.92) (xy 81.28 121.92)
 		)
 		(stroke
 			(width 0)
@@ -10354,16 +10028,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 154.94) (xy 245.11 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d34bb27-c5bb-4585-8683-2f5897e706b8")
-	)
-	(wire
-		(pts
 			(xy 146.05 186.69) (xy 146.05 191.77)
 		)
 		(stroke
@@ -10374,7 +10038,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 137.16) (xy 60.96 137.16)
+			(xy 60.96 137.16) (xy 69.85 137.16)
 		)
 		(stroke
 			(width 0)
@@ -10401,16 +10065,6 @@
 			(type default)
 		)
 		(uuid "42bf775a-7880-438d-9850-93a0480344fe")
-	)
-	(wire
-		(pts
-			(xy 370.84 144.78) (xy 405.13 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42f67c9c-7ff6-47da-96f2-7b2fb11e36b4")
 	)
 	(wire
 		(pts
@@ -10484,16 +10138,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 154.94) (xy 251.46 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ade623d-06ba-4976-bdc6-c529a7f79154")
-	)
-	(wire
-		(pts
 			(xy 273.05 154.94) (xy 279.4 154.94)
 		)
 		(stroke
@@ -10504,23 +10148,13 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 63.5) (xy 320.04 63.5)
+			(xy 320.04 63.5) (xy 328.93 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4bc1518d-1d79-4fa5-a929-48d60b6c90ae")
-	)
-	(wire
-		(pts
-			(xy 238.76 132.08) (xy 238.76 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c1272f4-ac1e-4e15-81b6-1ef25cdc2f05")
 	)
 	(wire
 		(pts
@@ -10544,26 +10178,6 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 154.94) (xy 345.44 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d3a8c05-368a-476e-9059-b54151570c76")
-	)
-	(wire
-		(pts
-			(xy 386.08 173.99) (xy 387.35 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d823ac3-988c-43df-ba53-43b4955fc8f3")
-	)
-	(wire
-		(pts
 			(xy 304.8 144.78) (xy 325.12 144.78)
 		)
 		(stroke
@@ -10571,36 +10185,6 @@
 			(type default)
 		)
 		(uuid "4e4f9b0c-5100-4908-9164-f601e0cd4cd7")
-	)
-	(wire
-		(pts
-			(xy 182.88 160.02) (xy 189.23 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fe4d54c-1031-4f6b-aa78-36ba1d0304a7")
-	)
-	(wire
-		(pts
-			(xy 76.2 154.94) (xy 76.2 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ff57c09-e98e-4c47-b369-5becd35ea24e")
-	)
-	(wire
-		(pts
-			(xy 259.08 132.08) (xy 259.08 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50d100f5-e20f-45c1-8077-5b1e550e251a")
 	)
 	(wire
 		(pts
@@ -10614,26 +10198,6 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 167.64) (xy 325.12 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "524201d1-aa8a-455c-b04f-99a77eea3914")
-	)
-	(wire
-		(pts
-			(xy 325.12 121.92) (xy 403.86 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52d3fb13-a54f-4b52-ba9e-b112ac62a9e9")
-	)
-	(wire
-		(pts
 			(xy 198.12 86.36) (xy 198.12 109.22)
 		)
 		(stroke
@@ -10641,16 +10205,6 @@
 			(type default)
 		)
 		(uuid "53661517-3749-4ae7-85fa-3aa998c644c2")
-	)
-	(wire
-		(pts
-			(xy 40.64 137.16) (xy 46.99 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "538d3b27-85c7-4580-b320-701c6b7764eb")
 	)
 	(wire
 		(pts
@@ -10734,7 +10288,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 167.64) (xy 304.8 167.64)
+			(xy 284.48 167.64) (xy 325.12 167.64)
 		)
 		(stroke
 			(width 0)
@@ -10761,26 +10315,6 @@
 			(type default)
 		)
 		(uuid "5ae92315-1106-4bcf-912f-27aa63e6fbc6")
-	)
-	(wire
-		(pts
-			(xy 314.96 114.3) (xy 325.12 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b9197ee-5d65-46df-a057-b5d171537aa0")
-	)
-	(wire
-		(pts
-			(xy 60.96 167.64) (xy 87.63 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cf67485-33e7-413b-bd91-86ae93d7b2f0")
 	)
 	(wire
 		(pts
@@ -10944,17 +10478,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 144.78) (xy 81.28 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cc6f983-bd4e-4fe0-ba8a-788277cd198d")
-	)
-	(wire
-		(pts
-			(xy 314.96 137.16) (xy 325.12 137.16)
+			(xy 294.64 137.16) (xy 304.8 137.16)
 		)
 		(stroke
 			(width 0)
@@ -10994,26 +10518,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 154.94) (xy 35.56 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f80aefc-acdc-4b4a-80f0-1fe9d3574611")
-	)
-	(wire
-		(pts
-			(xy 55.88 154.94) (xy 55.88 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70e94dac-b8a7-4147-a0d8-3969352f9c4b")
-	)
-	(wire
-		(pts
 			(xy 81.28 144.78) (xy 101.6 144.78)
 		)
 		(stroke
@@ -11031,16 +10535,6 @@
 			(type default)
 		)
 		(uuid "71fd7f14-d5b1-4528-81ca-84cee0064c6c")
-	)
-	(wire
-		(pts
-			(xy 391.16 99.06) (xy 403.86 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74cf55f6-17fd-4b42-855e-fb5f07fb66fe")
 	)
 	(wire
 		(pts
@@ -11254,13 +10748,23 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 132.08) (xy 320.04 132.08)
+			(xy 289.56 132.08) (xy 299.72 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7e518ac0-cf61-4347-8c36-f4e4f1d4e5be")
+	)
+	(wire
+		(pts
+			(xy 60.96 144.78) (xy 81.28 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f34de00-8b34-48ea-a48e-80dcd0ff9809")
 	)
 	(wire
 		(pts
@@ -11271,16 +10775,6 @@
 			(type default)
 		)
 		(uuid "7fffeb17-e17d-42ff-9245-d692ae163bac")
-	)
-	(wire
-		(pts
-			(xy 177.8 154.94) (xy 177.8 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "810b762e-3a30-4800-9d2c-531ab2e9d1a9")
 	)
 	(wire
 		(pts
@@ -11304,6 +10798,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 68.58) (xy 381 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81987e9a-6d52-4033-bb01-fc9259167485")
+	)
+	(wire
+		(pts
 			(xy 157.48 109.22) (xy 157.48 132.08)
 		)
 		(stroke
@@ -11324,16 +10828,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 154.94) (xy 184.15 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83bb6ce5-125c-435c-9f11-60035f7b3310")
-	)
-	(wire
-		(pts
 			(xy 55.88 86.36) (xy 55.88 132.08)
 		)
 		(stroke
@@ -11344,16 +10838,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 154.94) (xy 238.76 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "856641d3-efea-40f4-a6dc-811d4489d723")
-	)
-	(wire
-		(pts
 			(xy 320.04 25.4) (xy 320.04 35.56)
 		)
 		(stroke
@@ -11361,16 +10845,6 @@
 			(type default)
 		)
 		(uuid "858c1069-98ec-4766-b2f2-7e7ce3742d16")
-	)
-	(wire
-		(pts
-			(xy 96.52 132.08) (xy 96.52 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85994c44-72a7-4490-a26d-ef84683de0b4")
 	)
 	(wire
 		(pts
@@ -11391,16 +10865,6 @@
 			(type default)
 		)
 		(uuid "882b6925-447d-4c54-95ca-ad8a51e17185")
-	)
-	(wire
-		(pts
-			(xy 116.84 132.08) (xy 116.84 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "886f9632-cbee-4a27-aed4-777dac95e6a5")
 	)
 	(wire
 		(pts
@@ -11554,7 +11018,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 114.3) (xy 48.26 114.3)
+			(xy 33.02 114.3) (xy 40.64 114.3)
 		)
 		(stroke
 			(width 0)
@@ -11654,26 +11118,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 144.78) (xy 67.31 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "986119dc-ffef-446c-b9d8-deb431c45ec5")
-	)
-	(wire
-		(pts
-			(xy 250.19 160.02) (xy 256.54 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98e6bdca-1020-4a3e-a14a-01f11f7ec4cb")
-	)
-	(wire
-		(pts
 			(xy 375.92 222.25) (xy 375.92 224.79)
 		)
 		(stroke
@@ -11721,16 +11165,6 @@
 			(type default)
 		)
 		(uuid "9b770d1a-209a-43d7-9519-39380364335a")
-	)
-	(wire
-		(pts
-			(xy 243.84 160.02) (xy 250.19 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b7a37f0-0e7d-49e8-9131-1827e5d77f28")
 	)
 	(wire
 		(pts
@@ -11794,7 +11228,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 109.22) (xy 43.18 109.22)
+			(xy 27.94 109.22) (xy 35.56 109.22)
 		)
 		(stroke
 			(width 0)
@@ -11831,16 +11265,6 @@
 			(type default)
 		)
 		(uuid "a675c699-eda3-4fe3-ab04-4a6efd2e6c58")
-	)
-	(wire
-		(pts
-			(xy 365.76 154.94) (xy 365.76 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6ab5f8e-63a4-498d-8cf5-2864606609a4")
 	)
 	(wire
 		(pts
@@ -11894,16 +11318,6 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 76.2) (xy 405.13 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a83cba29-5b19-4a7e-89c4-b229ae1bb08b")
-	)
-	(wire
-		(pts
 			(xy 238.76 86.36) (xy 238.76 109.22)
 		)
 		(stroke
@@ -11911,16 +11325,6 @@
 			(type default)
 		)
 		(uuid "a86a497b-1532-459c-af44-a3b18b07d295")
-	)
-	(wire
-		(pts
-			(xy 309.88 109.22) (xy 320.04 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab1823cd-a69e-4c7d-bc70-b5c7bdbe9b78")
 	)
 	(wire
 		(pts
@@ -12014,16 +11418,6 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 154.94) (xy 386.08 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b44e0838-305a-4d9b-bc15-7b2e496fb856")
-	)
-	(wire
-		(pts
 			(xy 304.8 99.06) (xy 350.52 99.06)
 		)
 		(stroke
@@ -12051,16 +11445,6 @@
 			(type default)
 		)
 		(uuid "b6f5ffbe-488b-42fa-a700-0f0240302fa0")
-	)
-	(wire
-		(pts
-			(xy 157.48 132.08) (xy 157.48 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b74a7cdb-6ff0-432d-aeab-c077c70296da")
 	)
 	(wire
 		(pts
@@ -12101,16 +11485,6 @@
 			(type default)
 		)
 		(uuid "bcb99411-674a-4dce-a905-0091c0d253e9")
-	)
-	(wire
-		(pts
-			(xy 55.88 132.08) (xy 55.88 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcc9bab3-a136-4014-b733-c1e471e82b36")
 	)
 	(wire
 		(pts
@@ -12214,6 +11588,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 144.78) (xy 60.96 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9ef4e79-9fd1-4d1a-b7e1-97985b972016")
+	)
+	(wire
+		(pts
 			(xy 365.76 35.56) (xy 365.76 63.5)
 		)
 		(stroke
@@ -12231,16 +11615,6 @@
 			(type default)
 		)
 		(uuid "cc4c267b-4e72-4a9f-9816-0812f156c10d")
-	)
-	(wire
-		(pts
-			(xy 35.56 132.08) (xy 41.91 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc7931f5-92b4-4814-b12e-9afa3570cbdb")
 	)
 	(wire
 		(pts
@@ -12284,16 +11658,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 167.64) (xy 256.54 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce794ed9-d573-42ce-9469-a1aaa78425af")
-	)
-	(wire
-		(pts
 			(xy 177.8 63.5) (xy 177.8 86.36)
 		)
 		(stroke
@@ -12314,7 +11678,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 68.58) (xy 325.12 68.58)
+			(xy 325.12 68.58) (xy 334.01 68.58)
 		)
 		(stroke
 			(width 0)
@@ -12354,16 +11718,6 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 132.08) (xy 299.72 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d240d310-0efc-451d-a345-67168fe6efe1")
-	)
-	(wire
-		(pts
 			(xy 350.52 167.64) (xy 370.84 167.64)
 		)
 		(stroke
@@ -12384,16 +11738,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 154.94) (xy 96.52 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d32f170b-3ef0-47cf-9413-2ae65761dec9")
-	)
-	(wire
-		(pts
 			(xy 162.56 48.26) (xy 182.88 48.26)
 		)
 		(stroke
@@ -12401,16 +11745,6 @@
 			(type default)
 		)
 		(uuid "d4515191-3602-4643-a784-44537bd9bf71")
-	)
-	(wire
-		(pts
-			(xy 101.6 167.64) (xy 121.92 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d67952fa-6265-40f8-9b7e-dc3fc48732b8")
 	)
 	(wire
 		(pts
@@ -12484,7 +11818,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 167.64) (xy 101.6 167.64)
+			(xy 87.63 167.64) (xy 182.88 167.64)
 		)
 		(stroke
 			(width 0)
@@ -12614,16 +11948,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 137.16) (xy 67.31 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e178a32e-af89-4286-9afd-5da099c7346b")
-	)
-	(wire
-		(pts
 			(xy 210.82 220.98) (xy 210.82 223.52)
 		)
 		(stroke
@@ -12694,7 +12018,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 167.64) (xy 60.96 167.64)
+			(xy 40.64 167.64) (xy 87.63 167.64)
 		)
 		(stroke
 			(width 0)
@@ -12794,16 +12118,6 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 154.94) (xy 320.04 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8f31aaf-913d-4cb5-a1b7-6dee04649850")
-	)
-	(wire
-		(pts
 			(xy 218.44 109.22) (xy 218.44 132.08)
 		)
 		(stroke
@@ -12844,16 +12158,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 167.64) (xy 189.23 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee9a3a2b-3920-4e88-97cb-88e6cbcc81ed")
-	)
-	(wire
-		(pts
 			(xy 40.64 48.26) (xy 81.28 48.26)
 		)
 		(stroke
@@ -12861,16 +12165,6 @@
 			(type default)
 		)
 		(uuid "ef81584c-90c4-4324-9461-aafd8e71653b")
-	)
-	(wire
-		(pts
-			(xy 218.44 154.94) (xy 218.44 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efe8d9df-01d3-424e-b2a7-5289e48fd96d")
 	)
 	(wire
 		(pts
@@ -12894,16 +12188,6 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 154.94) (xy 299.72 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f30d218a-8243-4c5f-8887-96adb3d2ae9d")
-	)
-	(wire
-		(pts
 			(xy 157.48 63.5) (xy 157.48 86.36)
 		)
 		(stroke
@@ -12911,16 +12195,6 @@
 			(type default)
 		)
 		(uuid "f344baef-e83f-4288-a281-e1dd99d78b96")
-	)
-	(wire
-		(pts
-			(xy 55.88 132.08) (xy 62.23 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5544ac8-dcdd-4c3c-bdd4-30cd14649faf")
 	)
 	(wire
 		(pts
@@ -12941,16 +12215,6 @@
 			(type default)
 		)
 		(uuid "f74c36ef-faeb-4e5f-bf00-ff93824dc623")
-	)
-	(wire
-		(pts
-			(xy 279.4 154.94) (xy 279.4 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f74c7f23-e087-4293-b5e4-fb81c55d9b9e")
 	)
 	(wire
 		(pts
@@ -14568,7 +13832,7 @@
 	)
 	(global_label "ROW3"
 		(shape input)
-		(at 26.67 121.92 180)
+		(at 22.86 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14578,7 +13842,7 @@
 		)
 		(uuid "c597f1aa-f0ac-4835-9367-25b7289d45a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.4234 121.92 0)
+			(at 14.6134 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15218,7 +14482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "018226b3-6e46-4a4e-8ffd-8864068ddf0e")
-		(property "Reference" "MX50"
+		(property "Reference" "MX51"
 			(at 302.26 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15280,7 +14544,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX50")
+					(reference "MX51")
 					(unit 1)
 				)
 			)
@@ -15298,7 +14562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01a2636e-454d-4bad-b262-0c51e4e07d24")
-		(property "Reference" "D85"
+		(property "Reference" "D83"
 			(at 266.7 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15384,7 +14648,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D85")
+					(reference "D83")
 					(unit 1)
 				)
 			)
@@ -15392,7 +14656,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 52.07 134.62 0)
+		(at 58.42 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15402,8 +14666,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04278bc3-a413-400e-ba97-40e3862f0af0")
-		(property "Reference" "MX73"
-			(at 52.07 127 0)
+		(property "Reference" "MX72"
+			(at 58.42 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15413,7 +14677,7 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 52.07 129.54 0)
+			(at 58.42 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15423,7 +14687,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 52.07 134.62 0)
+			(at 58.42 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15434,7 +14698,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 134.62 0)
+			(at 58.42 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15445,7 +14709,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 52.07 134.62 0)
+			(at 58.42 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15464,7 +14728,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX73")
+					(reference "MX72")
 					(unit 1)
 				)
 			)
@@ -16015,7 +15279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b244912-8b61-44a7-8327-16c859b3fccf")
-		(property "Reference" "MX90"
+		(property "Reference" "MX88"
 			(at 38.1 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16035,7 +15299,7 @@
 				)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1.5u"
+		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
 			(at 38.1 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16077,7 +15341,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX90")
+					(reference "MX88")
 					(unit 1)
 				)
 			)
@@ -16095,7 +15359,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bb315df-cdd1-47f9-859e-0587b49e335d")
-		(property "Reference" "D40"
+		(property "Reference" "D41"
 			(at 104.14 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16181,7 +15445,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D40")
+					(reference "D41")
 					(unit 1)
 				)
 			)
@@ -16431,7 +15695,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d891b3f-d525-4e3e-bb87-0fb1fa3b5b07")
-		(property "Reference" "D39"
+		(property "Reference" "D40"
 			(at 83.82 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16517,7 +15781,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D39")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -16535,7 +15799,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0da2622f-cda7-450b-8425-1ed305084040")
-		(property "Reference" "D81"
+		(property "Reference" "D79"
 			(at 185.42 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16621,7 +15885,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D81")
+					(reference "D79")
 					(unit 1)
 				)
 			)
@@ -16639,7 +15903,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e4a96f6-3554-4962-bd3a-f45bcf18ce39")
-		(property "Reference" "MX45"
+		(property "Reference" "MX46"
 			(at 200.66 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16701,7 +15965,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX45")
+					(reference "MX46")
 					(unit 1)
 				)
 			)
@@ -16867,7 +16131,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 322.58 66.04 0)
+		(at 331.47 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16878,7 +16142,7 @@
 		(fields_autoplaced yes)
 		(uuid "1211a566-2829-44f0-a024-b31dbc51ae0b")
 		(property "Reference" "MX33"
-			(at 322.58 58.42 0)
+			(at 331.47 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16888,9 +16152,10 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 322.58 60.96 0)
+			(at 331.47 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16898,7 +16163,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 322.58 66.04 0)
+			(at 331.47 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16909,7 +16174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 322.58 66.04 0)
+			(at 331.47 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16920,7 +16185,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 322.58 66.04 0)
+			(at 331.47 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16957,7 +16222,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "127cf632-b8c4-4b3b-b46b-ca6d2e5bd989")
-		(property "Reference" "MX41"
+		(property "Reference" "MX42"
 			(at 119.38 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17019,7 +16284,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX41")
+					(reference "MX42")
 					(unit 1)
 				)
 			)
@@ -17037,7 +16302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1304507c-1a52-4cde-841b-c628c575eeaf")
-		(property "Reference" "D50"
+		(property "Reference" "D51"
 			(at 307.34 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17123,7 +16388,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D50")
+					(reference "D51")
 					(unit 1)
 				)
 			)
@@ -17141,7 +16406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "135ca21c-c96e-416d-b802-42bbe5322ea2")
-		(property "Reference" "D59"
+		(property "Reference" "D60"
 			(at 124.46 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17227,7 +16492,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D59")
+					(reference "D60")
 					(unit 1)
 				)
 			)
@@ -17391,7 +16656,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "149e5e9f-e957-478b-8cec-c10a5880af74")
-		(property "Reference" "MX51"
+		(property "Reference" "MX52"
 			(at 322.58 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17453,7 +16718,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX51")
+					(reference "MX52")
 					(unit 1)
 				)
 			)
@@ -17575,7 +16840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15c83af7-2a33-4f4a-9ded-af3809b12058")
-		(property "Reference" "MX36"
+		(property "Reference" "MX37"
 			(at 388.62 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17637,7 +16902,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX36")
+					(reference "MX37")
 					(unit 1)
 				)
 			)
@@ -17742,110 +17007,6 @@
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
 					(reference "D21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 256.54 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "16b761ca-1858-416e-ae33-e1074a96aa04")
-		(property "Reference" "D102"
-			(at 259.08 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 259.08 165.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 256.54 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 256.54 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 256.54 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 256.54 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f01ec50-db98-4c21-9097-e5141b529c04")
-		)
-		(pin "2"
-			(uuid "d55f5987-1709-4a96-853d-7178dc74adab")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D102")
 					(unit 1)
 				)
 			)
@@ -18046,7 +17207,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "185af84a-c116-4412-892d-e131ecc61797")
-		(property "Reference" "MX78"
+		(property "Reference" "MX76"
 			(at 119.38 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18108,7 +17269,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX78")
+					(reference "MX76")
 					(unit 1)
 				)
 			)
@@ -18273,86 +17434,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 247.65 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1d68c0c6-16a6-47d3-9ad7-b16b82ce555e")
-		(property "Reference" "MX101"
-			(at 247.65 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 247.65 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1.5u"
-			(at 247.65 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 247.65 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1bfffbda-c34e-4439-a303-8d38f7da0857")
-		)
-		(pin "1"
-			(uuid "0c1a61e4-8758-41be-bcc7-ad6838c07b75")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D")
 		(at 325.12 72.39 90)
 		(unit 1)
@@ -18364,21 +17445,21 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e760275-f5a9-45c2-8e52-1843519266e3")
-		(property "Reference" "D33"
-			(at 327.66 71.1199 90)
+		(property "Reference" "D32"
+			(at 321.945 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.97 0.97)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1N4148"
 			(at 327.66 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18450,7 +17531,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D33")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -18800,86 +17881,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 220.98 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "23f2d9e7-167a-4439-8412-b8ecffd6306e")
-		(property "Reference" "MX99"
-			(at 220.98 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 220.98 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 220.98 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 220.98 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ee41a450-cf22-4456-9843-826d401cde4c")
-		)
-		(pin "1"
-			(uuid "f741a04b-fc60-442e-ac6c-fc3364bc5907")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX99")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 29.21 273.05 0)
 		(unit 1)
@@ -18969,7 +17970,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24bdd3c2-97d2-4974-88d4-2180e8746105")
-		(property "Reference" "D83"
+		(property "Reference" "D81"
 			(at 226.06 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19055,7 +18056,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D83")
+					(reference "D81")
 					(unit 1)
 				)
 			)
@@ -19232,7 +18233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2539aaaa-65ee-4ab9-bb8f-fdc5ffe97f8a")
-		(property "Reference" "D45"
+		(property "Reference" "D46"
 			(at 205.74 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19318,7 +18319,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D45")
+					(reference "D46")
 					(unit 1)
 				)
 			)
@@ -19496,7 +18497,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27c26535-2086-41ae-8248-89ac819422e0")
-		(property "Reference" "MX79"
+		(property "Reference" "MX77"
 			(at 139.7 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19558,7 +18559,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX79")
+					(reference "MX77")
 					(unit 1)
 				)
 			)
@@ -19576,7 +18577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29f51ddc-e456-4f6e-ac93-332d95298050")
-		(property "Reference" "D77"
+		(property "Reference" "D75"
 			(at 104.14 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19662,7 +18663,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D77")
+					(reference "D75")
 					(unit 1)
 				)
 			)
@@ -19670,7 +18671,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 48.26 118.11 90)
+		(at 40.64 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19680,8 +18681,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a06cc52-8a0d-447c-a759-dfb2020df8d5")
-		(property "Reference" "D56"
-			(at 50.8 116.8399 90)
+		(property "Reference" "D57"
+			(at 43.18 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19692,7 +18693,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 50.8 119.3799 90)
+			(at 43.18 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19703,7 +18704,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 48.26 118.11 0)
+			(at 40.64 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19714,7 +18715,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 118.11 0)
+			(at 40.64 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19725,7 +18726,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 48.26 118.11 0)
+			(at 40.64 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19736,7 +18737,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 48.26 118.11 0)
+			(at 40.64 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19747,7 +18748,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 48.26 118.11 0)
+			(at 40.64 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19766,7 +18767,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D56")
+					(reference "D57")
 					(unit 1)
 				)
 			)
@@ -19862,7 +18863,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2bb7f753-2f22-4978-b540-5725cf30c3c0")
-		(property "Reference" "D60"
+		(property "Reference" "D61"
 			(at 144.78 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19948,7 +18949,84 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D60")
+					(reference "D61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 353.06 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d19d961-53e2-4244-8375-eea772ddfd28")
+		(property "Reference" "#PWR031"
+			(at 353.06 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDSLD"
+			(at 349.25 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 353.06 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 353.06 245.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a0680ad-ce43-44e1-8842-f1b49736c486")
+		)
+		(instances
+			(project "MF80-DASi320"
+				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -20046,7 +19124,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30536b42-73e0-4a62-9f03-344135502d92")
-		(property "Reference" "MX85"
+		(property "Reference" "MX83"
 			(at 261.62 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20108,7 +19186,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX85")
+					(reference "MX83")
 					(unit 1)
 				)
 			)
@@ -20116,7 +19194,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 45.72 111.76 0)
+		(at 38.1 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20126,8 +19204,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "312dba9e-2c48-4f12-ac91-faf07f145290")
-		(property "Reference" "MX56"
-			(at 45.72 104.14 0)
+		(property "Reference" "MX57"
+			(at 38.1 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20137,7 +19215,7 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 45.72 106.68 0)
+			(at 38.1 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20147,7 +19225,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1.75u"
-			(at 45.72 111.76 0)
+			(at 38.1 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20158,7 +19236,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 111.76 0)
+			(at 38.1 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20169,7 +19247,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 45.72 111.76 0)
+			(at 38.1 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20188,87 +19266,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 302.26 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3193973f-adbf-424d-a96e-1c0e11ef4b76")
-		(property "Reference" "MX105"
-			(at 302.26 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 302.26 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 302.26 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 302.26 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 302.26 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fcc75500-d42c-4a06-a338-35543b7c2453")
-		)
-		(pin "1"
-			(uuid "8ef5708d-f0fe-48f1-ab58-1b184a86583d")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX105")
+					(reference "MX57")
 					(unit 1)
 				)
 			)
@@ -20286,7 +19284,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33252683-c15b-407b-958e-8d5b0a0c8c80")
-		(property "Reference" "MX104"
+		(property "Reference" "MX93"
 			(at 281.94 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20348,7 +19346,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX104")
+					(reference "MX93")
 					(unit 1)
 				)
 			)
@@ -20366,7 +19364,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33ef6af0-3f89-4e4a-a6ef-a65def7ac33b")
-		(property "Reference" "MX80"
+		(property "Reference" "MX78"
 			(at 160.02 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20428,7 +19426,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX80")
+					(reference "MX78")
 					(unit 1)
 				)
 			)
@@ -20622,7 +19620,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37c5b111-4b32-4632-acf7-5edca9911fc6")
-		(property "Reference" "MX84"
+		(property "Reference" "MX82"
 			(at 241.3 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20684,7 +19682,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX84")
+					(reference "MX82")
 					(unit 1)
 				)
 			)
@@ -20763,86 +19761,6 @@
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
 					(reference "#PWR0101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 119.38 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "39915b47-f9f1-4400-b8d7-384d1247d0ed")
-		(property "Reference" "MX95"
-			(at 119.38 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 119.38 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 119.38 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 119.38 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2ef376a9-89ee-4c0f-a99e-4c8b4a794b5a")
-		)
-		(pin "1"
-			(uuid "caeb0a03-dd2b-4ce0-b1a1-32ddadcdb592")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX95")
 					(unit 1)
 				)
 			)
@@ -21194,6 +20112,82 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
+		(at 44.45 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3fe56a3c-1c69-41fb-bfec-df45d88a0051")
+		(property "Reference" "S88"
+			(at 50.8 166.2429 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MX_stab"
+			(at 50.8 168.7829 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
+			(at 44.45 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cherry MX-style stabilizer"
+			(at 44.45 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MF80-DASi320"
+				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
+					(reference "S88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_stab")
 		(at 200.66 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -21204,7 +20198,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40dca682-32ba-458a-9603-b767be86e27f")
-		(property "Reference" "S98"
+		(property "Reference" "S91"
 			(at 207.01 156.0829 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21226,7 +20220,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:STAB_MX_6u_7u_313u"
+		(property "Footprint" "My-Fi Footprints:STAB_MX_7u_8u"
 			(at 200.66 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -21262,7 +20256,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "S98")
+					(reference "S91")
 					(unit 1)
 				)
 			)
@@ -21270,7 +20264,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 302.26 134.62 0)
+		(at 322.58 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21281,7 +20275,7 @@
 		(fields_autoplaced yes)
 		(uuid "40fb6ada-464f-4f8a-9301-d54935bdb4b3")
 		(property "Reference" "MX86"
-			(at 302.26 127 0)
+			(at 322.58 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21291,7 +20285,7 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 302.26 129.54 0)
+			(at 322.58 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21300,8 +20294,8 @@
 				)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1.75u"
-			(at 302.26 134.62 0)
+		(property "Footprint" "My-Fi Footprints:SW_MX_1.5u"
+			(at 322.58 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21312,7 +20306,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 302.26 134.62 0)
+			(at 322.58 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21323,7 +20317,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 302.26 134.62 0)
+			(at 322.58 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21360,7 +20354,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40fc8b40-458d-4fbe-8a78-b7fb079593aa")
-		(property "Reference" "MX83"
+		(property "Reference" "MX81"
 			(at 220.98 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21422,7 +20416,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX83")
+					(reference "MX81")
 					(unit 1)
 				)
 			)
@@ -21440,7 +20434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "410725eb-3fac-4458-a31e-d30a4e2276d9")
-		(property "Reference" "MX52"
+		(property "Reference" "MX53"
 			(at 347.98 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21502,7 +20496,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX52")
+					(reference "MX53")
 					(unit 1)
 				)
 			)
@@ -21824,7 +20818,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 67.31 140.97 90)
+		(at 60.96 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21833,21 +20827,21 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4736d3ff-cfe1-49d2-bf0a-244e85b30124")
-		(property "Reference" "D75"
-			(at 63.5 143.51 90)
+		(property "Reference" "D72"
+			(at 57.785 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.97 0.97)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1N4148"
-			(at 63.5 146.05 90)
+			(at 57.15 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21856,7 +20850,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 67.31 140.97 0)
+			(at 60.96 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21867,7 +20861,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 140.97 0)
+			(at 60.96 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21878,7 +20872,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 67.31 140.97 0)
+			(at 60.96 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21889,7 +20883,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 67.31 140.97 0)
+			(at 60.96 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21900,7 +20894,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 67.31 140.97 0)
+			(at 60.96 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21919,7 +20913,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D75")
+					(reference "D72")
 					(unit 1)
 				)
 			)
@@ -22007,7 +21001,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 312.42 66.04 0)
+		(at 322.58 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22018,7 +21012,7 @@
 		(fields_autoplaced yes)
 		(uuid "4852562c-14f0-487c-8d9b-3716653e8c23")
 		(property "Reference" "MX32"
-			(at 312.42 58.42 0)
+			(at 322.58 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22028,7 +21022,7 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 312.42 60.96 0)
+			(at 322.58 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22038,7 +21032,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 312.42 66.04 0)
+			(at 322.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22049,7 +21043,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 312.42 66.04 0)
+			(at 322.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22060,7 +21054,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 312.42 66.04 0)
+			(at 322.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22097,7 +21091,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48657dbb-0e6d-469b-a6e4-6d1335ef2dbb")
-		(property "Reference" "MX53"
+		(property "Reference" "MX54"
 			(at 368.3 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22159,7 +21153,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX53")
+					(reference "MX54")
 					(unit 1)
 				)
 			)
@@ -22255,7 +21249,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "493abe1e-a6b6-4c9b-b816-103dea3a7c31")
-		(property "Reference" "MX58"
+		(property "Reference" "MX59"
 			(at 99.06 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22317,111 +21311,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 60.96 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4b3ea746-b8d0-4a35-abb8-8c44bc35f9d9")
-		(property "Reference" "D91"
-			(at 63.5 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 63.5 165.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 60.96 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 60.96 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 60.96 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 60.96 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "154b8b45-a961-4111-b27f-f5fa4df28a59")
-		)
-		(pin "2"
-			(uuid "4fd6c311-59da-4bf6-9836-c98d1d4746b2")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D91")
+					(reference "MX59")
 					(unit 1)
 				)
 			)
@@ -22439,7 +21329,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bace9df-3b11-4879-b144-08d73515aeaa")
-		(property "Reference" "D66"
+		(property "Reference" "D67"
 			(at 266.7 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22525,7 +21415,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D66")
+					(reference "D67")
 					(unit 1)
 				)
 			)
@@ -22760,7 +21650,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 322.58 134.62 0)
+		(at 292.1 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22770,8 +21660,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c57c235-c942-448e-b7e9-793be501c86d")
-		(property "Reference" "MX88"
-			(at 322.58 127 0)
+		(property "Reference" "MX84"
+			(at 292.1 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22781,17 +21671,18 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 322.58 129.54 0)
+			(at 292.1 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 322.58 134.62 0)
+		(property "Footprint" "My-Fi Footprints:SW_MX_1.25u"
+			(at 292.1 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22802,7 +21693,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 322.58 134.62 0)
+			(at 292.1 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22813,7 +21704,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 322.58 134.62 0)
+			(at 292.1 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22832,7 +21723,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX88")
+					(reference "MX84")
 					(unit 1)
 				)
 			)
@@ -22851,20 +21742,20 @@
 		(fields_autoplaced yes)
 		(uuid "4c82f9ce-2175-4398-800b-57abec1070af")
 		(property "Reference" "D35"
-			(at 373.38 71.1199 90)
+			(at 367.665 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.97 0.97)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1N4148"
 			(at 373.38 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22943,112 +21834,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 223.52 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4ce77f7f-821a-4c7a-b443-af15afead8cc")
-		(property "Reference" "D99"
-			(at 226.06 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 226.06 165.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 223.52 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 223.52 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 223.52 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 223.52 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e443e54-e877-4317-8caa-0c03032cf7a6")
-		)
-		(pin "2"
-			(uuid "8d38a389-e079-4dea-918a-1131597f01c8")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D99")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 360.68 48.26 0)
+		(at 378.46 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23058,21 +21845,21 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d4d9ce1-6a49-4ce8-8aac-0dbd57869a7d")
-		(property "Reference" "S15"
-			(at 367.03 46.8629 0)
+		(property "Reference" "S16"
+			(at 378.46 44.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 367.03 49.4029 0)
+			(at 384.81 45.5929 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23080,8 +21867,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_2u"
-			(at 360.68 48.26 0)
+		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
+			(at 378.46 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23092,7 +21879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 360.68 48.26 0)
+			(at 378.46 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23103,7 +21890,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 360.68 48.26 0)
+			(at 378.46 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23116,7 +21903,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "S15")
+					(reference "S16")
 					(unit 1)
 				)
 			)
@@ -23200,86 +21987,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 180.34 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f991fa8-487b-4731-aa11-3576fea3f060")
-		(property "Reference" "MX97"
-			(at 180.34 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 180.34 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 180.34 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 180.34 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3aba8b1c-e544-47b6-8b66-1b2786f29679")
-		)
-		(pin "1"
-			(uuid "72d7becc-7e6f-458f-93ce-97b404fa7d90")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX97")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D")
 		(at 350.52 95.25 90)
 		(unit 1)
@@ -23291,7 +21998,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5144a258-352c-4e37-935c-479693b4d883")
-		(property "Reference" "D52"
+		(property "Reference" "D53"
 			(at 353.06 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23377,7 +22084,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D52")
+					(reference "D53")
 					(unit 1)
 				)
 			)
@@ -23395,7 +22102,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51821aef-0fab-4111-961e-f954e1bad241")
-		(property "Reference" "MX77"
+		(property "Reference" "MX75"
 			(at 99.06 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23457,7 +22164,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX77")
+					(reference "MX75")
 					(unit 1)
 				)
 			)
@@ -23670,7 +22377,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "57050277-87c6-4f94-9f9e-0e54adf385b6")
-		(property "Reference" "D78"
+		(property "Reference" "D76"
 			(at 124.46 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23756,7 +22463,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D78")
+					(reference "D76")
 					(unit 1)
 				)
 			)
@@ -23774,7 +22481,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "577ec5be-4b1c-4f5a-ac0f-54e66fbb1170")
-		(property "Reference" "MX16"
+		(property "Reference" "MX15"
 			(at 368.3 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23836,7 +22543,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX16")
+					(reference "MX15")
 					(unit 1)
 				)
 			)
@@ -23947,110 +22654,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 101.6 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "58a97ac4-1c8d-4f2e-a247-139b2b7975f6")
-		(property "Reference" "D94"
-			(at 104.14 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 104.14 165.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 101.6 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 101.6 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 101.6 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 101.6 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "67bf323b-62b4-4b01-b905-60f2dcc41f84")
-		)
-		(pin "2"
-			(uuid "6d4e6657-e7fa-4751-b10c-4757f19e9342")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D94")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
 		(at 139.7 111.76 0)
 		(unit 1)
@@ -24062,7 +22665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58f8641f-7000-48b6-8430-a3c191d4f082")
-		(property "Reference" "MX60"
+		(property "Reference" "MX61"
 			(at 139.7 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24124,7 +22727,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX60")
+					(reference "MX61")
 					(unit 1)
 				)
 			)
@@ -24324,7 +22927,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a6140f2-61dc-4f66-a9f7-920132b1ddc6")
-		(property "Reference" "MX38"
+		(property "Reference" "MX39"
 			(at 58.42 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24386,7 +22989,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX38")
+					(reference "MX39")
 					(unit 1)
 				)
 			)
@@ -24482,7 +23085,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d1be8ca-4f79-491e-89e8-bd0bd82fa7fc")
-		(property "Reference" "D79"
+		(property "Reference" "D77"
 			(at 144.78 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24568,7 +23171,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D79")
+					(reference "D77")
 					(unit 1)
 				)
 			)
@@ -24586,7 +23189,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f2085b1-d690-4e7f-a4a5-56952688f001")
-		(property "Reference" "MX57"
+		(property "Reference" "MX58"
 			(at 78.74 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24648,7 +23251,83 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX57")
+					(reference "MX58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_stab")
+		(at 314.96 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6106da24-1aea-4ab1-bff8-16d32419d44e")
+		(property "Reference" "S94"
+			(at 321.31 162.4329 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MX_stab"
+			(at 321.31 164.9729 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
+			(at 314.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cherry MX-style stabilizer"
+			(at 314.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MF80-DASi320"
+				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
+					(reference "S94")
 					(unit 1)
 				)
 			)
@@ -24839,7 +23518,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62fdb462-d40a-4ad4-a05b-8003e6e27b4f")
-		(property "Reference" "D46"
+		(property "Reference" "D47"
 			(at 226.06 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24925,7 +23604,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D46")
+					(reference "D47")
 					(unit 1)
 				)
 			)
@@ -25253,110 +23932,6 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 142.24 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "674aab3a-da0d-40c8-9806-5aa4e792c784")
-		(property "Reference" "D96"
-			(at 144.78 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 144.78 165.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 142.24 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 142.24 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 142.24 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 142.24 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "99439ef3-fc6b-4aa9-a14b-ba1fee551096")
-		)
-		(pin "2"
-			(uuid "37b5b141-f5ad-4bd5-8b1a-b0627013bd75")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D96")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
 		(at 243.84 95.25 90)
 		(unit 1)
 		(body_style 1)
@@ -25367,7 +23942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67b8e9b4-6bdb-4140-8c72-735d2a4935c5")
-		(property "Reference" "D47"
+		(property "Reference" "D48"
 			(at 246.38 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25453,7 +24028,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D47")
+					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -25759,7 +24334,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a8ee2e7-3a22-48f2-b147-329b4f853137")
-		(property "Reference" "MX89"
+		(property "Reference" "MX87"
 			(at 368.3 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25821,7 +24396,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX89")
+					(reference "MX87")
 					(unit 1)
 				)
 			)
@@ -25909,7 +24484,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 58.42 134.62 0)
+		(at 67.31 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25919,8 +24494,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d33e175-0d30-4498-944a-9aa35adabf21")
-		(property "Reference" "MX74"
-			(at 58.42 127 0)
+		(property "Reference" "MX73"
+			(at 67.31 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25930,9 +24505,10 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 58.42 129.54 0)
+			(at 67.31 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25940,7 +24516,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1.25u"
-			(at 58.42 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25951,7 +24527,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25962,7 +24538,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 58.42 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25981,7 +24557,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX74")
+					(reference "MX73")
 					(unit 1)
 				)
 			)
@@ -26079,7 +24655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d8a9c01-8941-410f-885e-1323bb0395ac")
-		(property "Reference" "D62"
+		(property "Reference" "D63"
 			(at 185.42 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26165,7 +24741,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D62")
+					(reference "D63")
 					(unit 1)
 				)
 			)
@@ -26333,86 +24909,6 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 44.45 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "700687fe-2ae8-4527-8bb6-d982ae8d6e89")
-		(property "Reference" "MX72"
-			(at 44.45 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 44.45 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1.25u"
-			(at 44.45 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 44.45 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ae0f23a1-fb88-4ae4-8fc3-2d643e8ce84c")
-		)
-		(pin "1"
-			(uuid "37fc1e8f-5ff2-4149-a854-6917e0220c6e")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX72")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
 		(at 388.62 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -26423,7 +24919,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "725c9ce6-0b0c-4793-9884-7cdaaf47a75f")
-		(property "Reference" "MX109"
+		(property "Reference" "MX97"
 			(at 388.62 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26485,7 +24981,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX109")
+					(reference "MX97")
 					(unit 1)
 				)
 			)
@@ -26861,7 +25357,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 38.1 111.76 0)
+		(at 30.48 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26871,8 +25367,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77db3951-cba1-4775-a8e7-44f8aa282b62")
-		(property "Reference" "MX55"
-			(at 38.1 104.14 0)
+		(property "Reference" "MX56"
+			(at 30.48 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26882,9 +25378,10 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 38.1 106.68 0)
+			(at 30.48 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26892,7 +25389,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1.75u_STP_1.25"
-			(at 38.1 111.76 0)
+			(at 30.48 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26903,7 +25400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 111.76 0)
+			(at 30.48 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26914,7 +25411,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 38.1 111.76 0)
+			(at 30.48 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26933,7 +25430,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX55")
+					(reference "MX56")
 					(unit 1)
 				)
 			)
@@ -27881,7 +26378,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b798c52-37eb-44f1-8585-bf8548faf6a8")
-		(property "Reference" "D57"
+		(property "Reference" "D58"
 			(at 83.82 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27967,7 +26464,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D57")
+					(reference "D58")
 					(unit 1)
 				)
 			)
@@ -27985,7 +26482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d418b06-bf88-434e-a066-19bc898699b3")
-		(property "Reference" "MX66"
+		(property "Reference" "MX67"
 			(at 261.62 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28047,7 +26544,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX66")
+					(reference "MX67")
 					(unit 1)
 				)
 			)
@@ -28065,7 +26562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d4858ba-b5f9-4c12-b404-5a776f83a8a7")
-		(property "Reference" "D90"
+		(property "Reference" "D88"
 			(at 43.18 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28151,7 +26648,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D90")
+					(reference "D88")
 					(unit 1)
 				)
 			)
@@ -28159,7 +26656,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 304.8 140.97 90)
+		(at 325.12 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28170,7 +26667,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e42d149-731f-4501-a76e-07ea050cd658")
 		(property "Reference" "D86"
-			(at 307.34 139.6999 90)
+			(at 327.66 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28181,7 +26678,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 307.34 142.2399 90)
+			(at 327.66 142.2399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28192,7 +26689,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 304.8 140.97 0)
+			(at 325.12 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28203,7 +26700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 140.97 0)
+			(at 325.12 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28214,7 +26711,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 304.8 140.97 0)
+			(at 325.12 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28225,7 +26722,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 304.8 140.97 0)
+			(at 325.12 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28236,7 +26733,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 304.8 140.97 0)
+			(at 325.12 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28481,7 +26978,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83547eab-6076-4424-a477-739759e3b9a6")
-		(property "Reference" "D93"
+		(property "Reference" "D89"
 			(at 90.17 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28567,7 +27064,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D93")
+					(reference "D89")
 					(unit 1)
 				)
 			)
@@ -28665,7 +27162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83ad87cc-316a-4f7d-b190-0ce0b262c141")
-		(property "Reference" "D80"
+		(property "Reference" "D78"
 			(at 165.1 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28751,7 +27248,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D80")
+					(reference "D78")
 					(unit 1)
 				)
 			)
@@ -28769,7 +27266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83b6ea24-35fd-47b2-a2b2-4dba743e0aa3")
-		(property "Reference" "D58"
+		(property "Reference" "D59"
 			(at 104.14 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28855,7 +27352,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D58")
+					(reference "D59")
 					(unit 1)
 				)
 			)
@@ -28873,7 +27370,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "865fd0e8-e234-4dcc-aa1a-6c4f8e46631b")
-		(property "Reference" "D89"
+		(property "Reference" "D87"
 			(at 373.38 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28959,7 +27456,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D89")
+					(reference "D87")
 					(unit 1)
 				)
 			)
@@ -29151,7 +27648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87aa3bec-11b8-46ff-94b7-6b6d68844707")
-		(property "Reference" "D76"
+		(property "Reference" "D74"
 			(at 83.82 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29237,7 +27734,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D76")
+					(reference "D74")
 					(unit 1)
 				)
 			)
@@ -29255,7 +27752,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87fcfb9d-0871-472f-b119-9e53f9b18d5b")
-		(property "Reference" "D65"
+		(property "Reference" "D66"
 			(at 246.38 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29341,7 +27838,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D65")
+					(reference "D66")
 					(unit 1)
 				)
 			)
@@ -29593,7 +28090,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a779166-8011-4758-915f-7ad0b353f745")
-		(property "Reference" "D63"
+		(property "Reference" "D64"
 			(at 205.74 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29679,7 +28176,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D63")
+					(reference "D64")
 					(unit 1)
 				)
 			)
@@ -29801,7 +28298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b4e4473-c561-4ec7-a94a-19519803d2c4")
-		(property "Reference" "D37"
+		(property "Reference" "D38"
 			(at 43.18 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29887,7 +28384,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D37")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -29984,7 +28481,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ba0ee2b-a5e9-4591-86d9-0a1995015f41")
-		(property "Reference" "MX54"
+		(property "Reference" "MX55"
 			(at 388.62 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30046,84 +28543,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX54")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 353.06 245.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c6f2b78-3a32-4184-b926-37ce6654f0f3")
-		(property "Reference" "#PWR031"
-			(at 353.06 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDREF"
-			(at 349.25 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 353.06 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 353.06 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 353.06 245.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "26386784-f7e9-49e4-a5b1-293ec6173917")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "#PWR031")
+					(reference "MX55")
 					(unit 1)
 				)
 			)
@@ -30141,7 +28561,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d827f4c-7363-4723-82ea-86a5dc6a6441")
-		(property "Reference" "D61"
+		(property "Reference" "D62"
 			(at 165.1 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30227,7 +28647,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D61")
+					(reference "D62")
 					(unit 1)
 				)
 			)
@@ -30325,7 +28745,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ec3ada1-71c7-416a-a46c-a101e8605e97")
-		(property "Reference" "D48"
+		(property "Reference" "D49"
 			(at 266.7 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30411,7 +28831,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D48")
+					(reference "D49")
 					(unit 1)
 				)
 			)
@@ -30509,7 +28929,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "901661bc-be77-4b38-839f-954d54aa9ef3")
-		(property "Reference" "D41"
+		(property "Reference" "D42"
 			(at 124.46 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30595,87 +29015,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 99.06 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "904a68ec-a4e9-4644-8d3d-1e9981bc6b77")
-		(property "Reference" "MX94"
-			(at 99.06 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 99.06 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 99.06 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 99.06 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e7a00c25-bf64-43e7-b09a-5321f20db993")
-		)
-		(pin "1"
-			(uuid "ee68410a-0185-4e9e-b007-07e3eb9554ac")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX94")
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -30765,7 +29105,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 325.12 140.97 90)
+		(at 304.8 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30775,8 +29115,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90b74995-fe15-4903-8a0a-bd26aec5b409")
-		(property "Reference" "D88"
-			(at 327.66 139.6999 90)
+		(property "Reference" "D85"
+			(at 307.34 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30787,7 +29127,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 327.66 142.2399 90)
+			(at 307.34 142.2399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30798,7 +29138,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 325.12 140.97 0)
+			(at 304.8 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30809,7 +29149,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 325.12 140.97 0)
+			(at 304.8 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30820,7 +29160,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 325.12 140.97 0)
+			(at 304.8 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30831,7 +29171,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 325.12 140.97 0)
+			(at 304.8 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30842,7 +29182,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 325.12 140.97 0)
+			(at 304.8 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30861,7 +29201,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D88")
+					(reference "D85")
 					(unit 1)
 				)
 			)
@@ -30879,7 +29219,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9115cc75-adcd-4875-b52f-175b31f7d6e7")
-		(property "Reference" "MX65"
+		(property "Reference" "MX66"
 			(at 241.3 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30941,7 +29281,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX65")
+					(reference "MX66")
 					(unit 1)
 				)
 			)
@@ -30959,7 +29299,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93c3611b-0ec2-4f5b-9b06-bc7e205585da")
-		(property "Reference" "D54"
+		(property "Reference" "D55"
 			(at 393.7 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31045,7 +29385,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D54")
+					(reference "D55")
 					(unit 1)
 				)
 			)
@@ -31063,7 +29403,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "943f3c42-b1d4-4f39-a665-2ff030b49af4")
-		(property "Reference" "D106"
+		(property "Reference" "D94"
 			(at 327.66 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31149,7 +29489,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D106")
+					(reference "D94")
 					(unit 1)
 				)
 			)
@@ -31375,7 +29715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97e91b36-850b-4410-bdb0-b07fba9312ce")
-		(property "Reference" "MX46"
+		(property "Reference" "MX47"
 			(at 220.98 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31437,7 +29777,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX46")
+					(reference "MX47")
 					(unit 1)
 				)
 			)
@@ -31455,7 +29795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a8228d8-1a6f-4f5b-9121-ff76afc01962")
-		(property "Reference" "MX40"
+		(property "Reference" "MX41"
 			(at 99.06 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31517,7 +29857,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX40")
+					(reference "MX41")
 					(unit 1)
 				)
 			)
@@ -31535,7 +29875,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ca31854-e1a6-4c56-9445-83717d74ef4e")
-		(property "Reference" "D109"
+		(property "Reference" "D97"
 			(at 393.7 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31621,7 +29961,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D109")
+					(reference "D97")
 					(unit 1)
 				)
 			)
@@ -31639,7 +29979,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d1f0b34-53a9-4d23-9a6b-870121ebc11f")
-		(property "Reference" "D44"
+		(property "Reference" "D45"
 			(at 185.42 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31725,7 +30065,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D44")
+					(reference "D45")
 					(unit 1)
 				)
 			)
@@ -31743,7 +30083,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d500d1b-0f9f-45c6-a0f7-72020e69d6bf")
-		(property "Reference" "MX48"
+		(property "Reference" "MX49"
 			(at 261.62 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31805,7 +30145,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX48")
+					(reference "MX49")
 					(unit 1)
 				)
 			)
@@ -31884,86 +30224,6 @@
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 322.58 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9ef341f0-84f2-436b-a82e-6bf798b08691")
-		(property "Reference" "MX70"
-			(at 322.58 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 322.58 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1.25u"
-			(at 322.58 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 322.58 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 322.58 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "80125710-4b18-430a-94ab-52bac4b39f01")
-		)
-		(pin "1"
-			(uuid "e971c13d-8b15-4182-bdfa-bc2c9fa733ca")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX70")
 					(unit 1)
 				)
 			)
@@ -32049,7 +30309,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 189.23 163.83 90)
+		(at 182.88 163.83 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32059,8 +30319,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1eb51eb-0a63-4096-ad25-ad252a65e36b")
-		(property "Reference" "D98"
-			(at 191.77 162.5599 90)
+		(property "Reference" "D91"
+			(at 185.42 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32071,7 +30331,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 191.77 165.0999 90)
+			(at 185.42 165.0999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32082,7 +30342,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 189.23 163.83 0)
+			(at 182.88 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32093,7 +30353,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 163.83 0)
+			(at 182.88 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32104,7 +30364,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 189.23 163.83 0)
+			(at 182.88 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32115,7 +30375,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 189.23 163.83 0)
+			(at 182.88 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32126,7 +30386,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 189.23 163.83 0)
+			(at 182.88 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32145,7 +30405,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D98")
+					(reference "D91")
 					(unit 1)
 				)
 			)
@@ -32243,7 +30503,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3a23980-65c5-473e-9cb4-c56c9a8a6b02")
-		(property "Reference" "MX106"
+		(property "Reference" "MX94"
 			(at 322.58 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32263,7 +30523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1.5u"
+		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
 			(at 322.58 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -32305,7 +30565,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX106")
+					(reference "MX94")
 					(unit 1)
 				)
 			)
@@ -32427,7 +30687,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4cecda5-af8c-4090-8b8b-18825166fcdd")
-		(property "Reference" "D67"
+		(property "Reference" "D68"
 			(at 287.02 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32513,7 +30773,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D67")
+					(reference "D68")
 					(unit 1)
 				)
 			)
@@ -32531,7 +30791,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a51eb859-f531-4cb3-a291-3897345a370a")
-		(property "Reference" "D64"
+		(property "Reference" "D65"
 			(at 226.06 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32617,7 +30877,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D64")
+					(reference "D65")
 					(unit 1)
 				)
 			)
@@ -32881,110 +31141,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 304.8 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a9a25c79-3e2c-4965-96ed-8b76c6180423")
-		(property "Reference" "D105"
-			(at 307.34 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 307.34 165.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 304.8 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 304.8 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 304.8 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 304.8 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 304.8 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea6bc025-88b8-4ace-a19c-e69e60d99560")
-		)
-		(pin "2"
-			(uuid "defba810-73d0-4c9f-9d18-b7e98566980c")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
 		(at 99.06 66.04 0)
 		(unit 1)
@@ -33076,7 +31232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab65fff4-7067-4cec-b94a-d671da22ef2f")
-		(property "Reference" "S51"
+		(property "Reference" "S52"
 			(at 335.28 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33098,7 +31254,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_ISO-ROT"
+		(property "Footprint" "My-Fi Footprints:STAB_MX_ISO-ROT"
 			(at 331.47 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -33134,7 +31290,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "S51")
+					(reference "S52")
 					(unit 1)
 				)
 			)
@@ -33152,7 +31308,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aba4d7f3-4bc2-4704-bd6d-9233366232fd")
-		(property "Reference" "MX93"
+		(property "Reference" "MX90"
 			(at 85.09 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33214,7 +31370,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX93")
+					(reference "MX90")
 					(unit 1)
 				)
 			)
@@ -33310,7 +31466,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad071c66-7e43-452b-8021-4a3656d59ddd")
-		(property "Reference" "MX59"
+		(property "Reference" "MX60"
 			(at 119.38 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33372,7 +31528,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX59")
+					(reference "MX60")
 					(unit 1)
 				)
 			)
@@ -33390,7 +31546,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ada73f09-7032-4b87-ba13-24c6e44af225")
-		(property "Reference" "MX39"
+		(property "Reference" "MX40"
 			(at 78.74 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33452,7 +31608,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX39")
+					(reference "MX40")
 					(unit 1)
 				)
 			)
@@ -33470,7 +31626,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "add1cbb0-7ad5-487b-8880-5423fac2374d")
-		(property "Reference" "MX62"
+		(property "Reference" "MX63"
 			(at 180.34 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33532,7 +31688,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX62")
+					(reference "MX63")
 					(unit 1)
 				)
 			)
@@ -33615,110 +31771,6 @@
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 121.92 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b1f87ad7-7f30-42b1-9d74-28735593f3cc")
-		(property "Reference" "D95"
-			(at 124.46 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 124.46 165.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 121.92 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 121.92 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 121.92 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 121.92 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f38e4f3-e929-4534-bc5e-8c5303b5591d")
-		)
-		(pin "2"
-			(uuid "e3aa7c9c-766e-41cc-92d4-4e487925a2af")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D95")
 					(unit 1)
 				)
 			)
@@ -34164,21 +32216,21 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b46cae97-284e-4dc4-b023-0dfe78bbe02a")
-		(property "Reference" "D68"
-			(at 307.34 116.8399 90)
+		(property "Reference" "D69"
+			(at 301.625 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.97 0.97)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1N4148"
 			(at 307.34 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34250,87 +32302,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D68")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 254 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7e29f97-6f9d-4edd-8e45-bca41acce847")
-		(property "Reference" "MX102"
-			(at 254 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 254 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 254 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 254 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fd3955b3-8d7c-460d-a382-5dfcbdfc6aaa")
-		)
-		(pin "1"
-			(uuid "89f13818-1223-4c50-8863-ad79ba0daf2a")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX102")
+					(reference "D69")
 					(unit 1)
 				)
 			)
@@ -34659,7 +32631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9eddb2a-e2d8-4c7d-921f-3ddf0f668656")
-		(property "Reference" "MX37"
+		(property "Reference" "MX38"
 			(at 38.1 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34721,7 +32693,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX37")
+					(reference "MX38")
 					(unit 1)
 				)
 			)
@@ -34739,7 +32711,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb6c145e-8bdd-4b6e-a210-b6bdd3887d80")
-		(property "Reference" "MX61"
+		(property "Reference" "MX62"
 			(at 160.02 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34801,7 +32773,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX61")
+					(reference "MX62")
 					(unit 1)
 				)
 			)
@@ -34906,86 +32878,6 @@
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
 					(reference "D19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 58.42 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bcd3bf33-02ed-4d98-8d9a-032c9920d613")
-		(property "Reference" "MX91"
-			(at 58.42 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 58.42 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 58.42 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 58.42 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5c00de83-6c10-4bcf-85ff-31178fc7ce45")
-		)
-		(pin "1"
-			(uuid "5dd1f64d-c4a2-4b23-92e7-41b11a4f4604")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX91")
 					(unit 1)
 				)
 			)
@@ -35187,7 +33079,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be9a5c6d-6c65-4b3b-9fff-085be58ddc2f")
-		(property "Reference" "MX44"
+		(property "Reference" "MX45"
 			(at 180.34 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35249,7 +33141,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX44")
+					(reference "MX45")
 					(unit 1)
 				)
 			)
@@ -35590,7 +33482,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 312.42 111.76 0)
+		(at 322.58 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35600,8 +33492,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5e566bb-de16-4bd0-a56c-c46768adeb4b")
-		(property "Reference" "MX69"
-			(at 312.42 104.14 0)
+		(property "Reference" "MX70"
+			(at 322.58 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35611,7 +33503,7 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 312.42 106.68 0)
+			(at 322.58 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35621,7 +33513,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 312.42 111.76 0)
+			(at 322.58 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35632,7 +33524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 312.42 111.76 0)
+			(at 322.58 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35643,7 +33535,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 312.42 111.76 0)
+			(at 322.58 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35662,7 +33554,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX69")
+					(reference "MX70")
 					(unit 1)
 				)
 			)
@@ -35670,7 +33562,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 314.96 144.78 0)
+		(at 292.1 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35680,21 +33572,21 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7331574-81e3-4ed6-a053-7ec2f37cb6d8")
-		(property "Reference" "S87"
-			(at 321.31 143.3829 0)
+		(property "Reference" "S85"
+			(at 292.1 140.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 321.31 145.9229 0)
+			(at 298.45 142.1129 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35702,8 +33594,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_2.75u"
-			(at 314.96 144.78 0)
+		(property "Footprint" "My-Fi Footprints:STAB_MX_2.75u"
+			(at 292.1 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35714,7 +33606,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 314.96 144.78 0)
+			(at 292.1 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35725,7 +33617,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 314.96 144.78 0)
+			(at 292.1 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35738,7 +33630,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "S87")
+					(reference "S85")
 					(unit 1)
 				)
 			)
@@ -35756,7 +33648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8c5ab62-beee-4215-90af-01409c60da6b")
-		(property "Reference" "MX42"
+		(property "Reference" "MX43"
 			(at 139.7 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35818,7 +33710,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX42")
+					(reference "MX43")
 					(unit 1)
 				)
 			)
@@ -36020,7 +33912,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb4b4ae3-5032-461c-a8b0-05c0525b1423")
-		(property "Reference" "D104"
+		(property "Reference" "D93"
 			(at 287.02 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36106,7 +33998,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D104")
+					(reference "D93")
 					(unit 1)
 				)
 			)
@@ -36217,6 +34109,82 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_stab")
+		(at 378.46 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd4f9463-7aa3-4427-a096-320141987a53")
+		(property "Reference" "S36"
+			(at 378.46 72.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "MX_stab"
+			(at 384.81 73.5329 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
+			(at 378.46 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cherry MX-style stabilizer"
+			(at 378.46 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MF80-DASi320"
+				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
+					(reference "S36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 142.24 95.25 90)
 		(unit 1)
@@ -36228,7 +34196,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cea57844-96ee-4a60-a9bb-374506988e26")
-		(property "Reference" "D42"
+		(property "Reference" "D43"
 			(at 144.78 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36314,7 +34282,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D42")
+					(reference "D43")
 					(unit 1)
 				)
 			)
@@ -36409,7 +34377,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfe60f9d-2720-4d53-a721-ecb0e21e42a8")
-		(property "Reference" "MX103"
+		(property "Reference" "MX92"
 			(at 275.59 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36471,7 +34439,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX103")
+					(reference "MX92")
 					(unit 1)
 				)
 			)
@@ -36567,7 +34535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5d5847c-5e95-421b-8fdb-9db40b8ac732")
-		(property "Reference" "D36"
+		(property "Reference" "D37"
 			(at 393.7 71.1199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36653,7 +34621,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D36")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -36765,7 +34733,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 312.42 134.62 0)
+		(at 302.26 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36775,8 +34743,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d78e1aed-700f-490a-8d3e-5c3634fdca72")
-		(property "Reference" "MX87"
-			(at 312.42 127 0)
+		(property "Reference" "MX85"
+			(at 302.26 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36786,7 +34754,7 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 312.42 129.54 0)
+			(at 302.26 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36796,7 +34764,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 312.42 134.62 0)
+			(at 302.26 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36807,7 +34775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 312.42 134.62 0)
+			(at 302.26 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36818,7 +34786,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 312.42 134.62 0)
+			(at 302.26 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36837,7 +34805,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX87")
+					(reference "MX85")
 					(unit 1)
 				)
 			)
@@ -36865,7 +34833,7 @@
 				)
 			)
 		)
-		(property "Value" "GNDREF"
+		(property "Value" "GNDSLD"
 			(at 306.07 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36921,86 +34889,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 64.77 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "db9c64cc-9445-4620-bc17-9a69fecefd02")
-		(property "Reference" "MX75"
-			(at 64.77 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 64.77 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 64.77 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 64.77 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8c68f563-04bb-4470-ac89-20f61874b621")
-		)
-		(pin "1"
-			(uuid "0cde89a6-b11e-4160-843d-5df12cd9cc41")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX75")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D")
 		(at 60.96 95.25 90)
 		(unit 1)
@@ -37012,7 +34900,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcae5473-9db0-4b96-96d2-bc297ee5f21b")
-		(property "Reference" "D38"
+		(property "Reference" "D39"
 			(at 63.5 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37098,7 +34986,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D38")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -37290,7 +35178,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 58.42 140.97 0)
+		(at 67.945 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37299,21 +35187,21 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0950fb2-ead0-417c-8874-5dc46298ba5a")
-		(property "Reference" "S73"
-			(at 57.15 139.7 0)
+		(property "Reference" "S72"
+			(at 67.945 140.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 57.15 144.78 0)
+			(at 66.675 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37321,8 +35209,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_2.25u"
-			(at 58.42 140.97 0)
+		(property "Footprint" "My-Fi Footprints:STAB_MX_2.25u"
+			(at 67.945 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37333,7 +35221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 140.97 0)
+			(at 67.945 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37344,7 +35232,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 58.42 140.97 0)
+			(at 67.945 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37357,7 +35245,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "S73")
+					(reference "S72")
 					(unit 1)
 				)
 			)
@@ -37479,7 +35367,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e375ca59-6116-4e00-8cef-308f06d322a6")
-		(property "Reference" "MX64"
+		(property "Reference" "MX65"
 			(at 220.98 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37541,87 +35429,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 241.3 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e3efa98c-d96a-4b27-9169-ba31c3c729a5")
-		(property "Reference" "MX100"
-			(at 241.3 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 241.3 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 241.3 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 241.3 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "10b29062-63a8-46d6-b068-5b4ef58e0edb")
-		)
-		(pin "1"
-			(uuid "2a64f018-1645-4139-b3ae-8cdeb1c774f2")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX100")
+					(reference "MX65")
 					(unit 1)
 				)
 			)
@@ -37629,7 +35437,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 46.99 140.97 90)
+		(at 40.64 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37639,8 +35447,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5799610-1d87-4c17-8249-6f464e02d4b8")
-		(property "Reference" "D72"
-			(at 49.53 139.6999 90)
+		(property "Reference" "D71"
+			(at 43.18 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37651,7 +35459,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 49.53 142.2399 90)
+			(at 43.18 142.2399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37662,7 +35470,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 46.99 140.97 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37673,7 +35481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 140.97 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37684,7 +35492,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 46.99 140.97 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37695,7 +35503,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 46.99 140.97 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37706,7 +35514,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 46.99 140.97 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37725,7 +35533,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D72")
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -37847,7 +35655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6deba41-9593-4cf0-8f86-bb67de5e7f48")
-		(property "Reference" "MX43"
+		(property "Reference" "MX44"
 			(at 160.02 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37909,7 +35717,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX43")
+					(reference "MX44")
 					(unit 1)
 				)
 			)
@@ -38007,21 +35815,21 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8e4e736-3557-4775-b62b-c6dc110dc0c4")
-		(property "Reference" "D16"
-			(at 373.38 43.1799 90)
+		(property "Reference" "D15"
+			(at 367.665 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.97 0.97)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1N4148"
 			(at 373.38 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38093,7 +35901,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D16")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -38111,7 +35919,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eafc8958-ea6b-4fbb-9d7a-50f4fea7d508")
-		(property "Reference" "D108"
+		(property "Reference" "D96"
 			(at 373.38 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38197,7 +36005,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D108")
+					(reference "D96")
 					(unit 1)
 				)
 			)
@@ -38215,7 +36023,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eaff3034-fd51-496d-ad03-fad71e127199")
-		(property "Reference" "D53"
+		(property "Reference" "D54"
 			(at 373.38 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38301,7 +36109,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D53")
+					(reference "D54")
 					(unit 1)
 				)
 			)
@@ -38423,7 +36231,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed0ea867-023c-4f31-a01b-d56f391f1135")
-		(property "Reference" "MX49"
+		(property "Reference" "MX50"
 			(at 281.94 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38485,87 +36293,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 139.7 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f12eb3b8-0ec9-4a91-8c04-294c1814bad2")
-		(property "Reference" "MX96"
-			(at 139.7 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_solder"
-			(at 139.7 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 139.7 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 139.7 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5393a436-9d32-48cb-b96e-b9f7ea6bb699")
-		)
-		(pin "1"
-			(uuid "27066f32-c615-4e2b-bd64-256fdd44890b")
-		)
-		(instances
-			(project "MF80-DASi320"
-				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX96")
+					(reference "MX50")
 					(unit 1)
 				)
 			)
@@ -38663,7 +36391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f193d09d-b174-419e-a7b0-8ec5731afe46")
-		(property "Reference" "MX63"
+		(property "Reference" "MX64"
 			(at 200.66 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38725,7 +36453,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX63")
+					(reference "MX64")
 					(unit 1)
 				)
 			)
@@ -38733,7 +36461,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 314.96 121.92 0)
+		(at 313.69 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38743,21 +36471,21 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2e7e77a-f5e1-47c5-ac7e-09e92757bdc9")
-		(property "Reference" "S69"
-			(at 321.31 120.5229 0)
+		(property "Reference" "S70"
+			(at 313.69 117.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 321.31 123.0629 0)
+			(at 320.04 119.2529 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38765,8 +36493,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_2.25u"
-			(at 314.96 121.92 0)
+		(property "Footprint" "My-Fi Footprints:STAB_MX_2.25u"
+			(at 313.69 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38777,7 +36505,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 314.96 121.92 0)
+			(at 313.69 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38788,7 +36516,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 314.96 121.92 0)
+			(at 313.69 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38801,7 +36529,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "S69")
+					(reference "S70")
 					(unit 1)
 				)
 			)
@@ -38819,7 +36547,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3a40452-5a05-4512-9792-14d068bf9cd4")
-		(property "Reference" "D49"
+		(property "Reference" "D50"
 			(at 287.02 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38905,7 +36633,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D49")
+					(reference "D50")
 					(unit 1)
 				)
 			)
@@ -38923,7 +36651,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4fa4faa-839d-4c15-8e3c-92314e6e7bc7")
-		(property "Reference" "MX108"
+		(property "Reference" "MX96"
 			(at 368.3 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38985,7 +36713,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX108")
+					(reference "MX96")
 					(unit 1)
 				)
 			)
@@ -39003,7 +36731,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5893558-6b41-4cb7-88f6-5431370e5344")
-		(property "Reference" "MX107"
+		(property "Reference" "MX95"
 			(at 347.98 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39065,7 +36793,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX107")
+					(reference "MX95")
 					(unit 1)
 				)
 			)
@@ -39245,7 +36973,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f746d40f-1a7b-42f8-847a-127eb26eacf9")
-		(property "Reference" "MX81"
+		(property "Reference" "MX79"
 			(at 180.34 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39307,7 +37035,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX81")
+					(reference "MX79")
 					(unit 1)
 				)
 			)
@@ -39325,7 +37053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f776566a-6183-4c1d-9933-600e14569b73")
-		(property "Reference" "D82"
+		(property "Reference" "D80"
 			(at 205.74 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39411,7 +37139,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D82")
+					(reference "D80")
 					(unit 1)
 				)
 			)
@@ -39419,7 +37147,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 186.69 157.48 0)
+		(at 180.34 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39429,8 +37157,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f81752e6-c902-4bfb-a757-d493586ff59c")
-		(property "Reference" "MX98"
-			(at 186.69 149.86 0)
+		(property "Reference" "MX91"
+			(at 180.34 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39440,7 +37168,7 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 186.69 152.4 0)
+			(at 180.34 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39450,7 +37178,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 186.69 157.48 0)
+			(at 180.34 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39461,7 +37189,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 157.48 0)
+			(at 180.34 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39472,7 +37200,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 186.69 157.48 0)
+			(at 180.34 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39491,7 +37219,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX98")
+					(reference "MX91")
 					(unit 1)
 				)
 			)
@@ -39509,7 +37237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8a271b0-b12a-4b31-858b-871874b6bf28")
-		(property "Reference" "MX47"
+		(property "Reference" "MX48"
 			(at 241.3 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39571,7 +37299,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX47")
+					(reference "MX48")
 					(unit 1)
 				)
 			)
@@ -39589,7 +37317,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f90a42ca-bcc4-4cf0-be17-c91d6426ed98")
-		(property "Reference" "D107"
+		(property "Reference" "D95"
 			(at 353.06 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39675,7 +37403,88 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D107")
+					(reference "D95")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
+		(at 378.46 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9296689-1939-492f-ac72-f7f5107dbc2b")
+		(property "Reference" "MX36"
+			(at 378.46 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_solder"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
+			(at 378.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 378.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8523da54-35fa-4802-90b1-cfa468483121")
+		)
+		(pin "1"
+			(uuid "8cb4dfd0-a39b-431a-b9dd-b91e9fd4cbc7")
+		)
+		(instances
+			(project "MF80-DASi320"
+				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
+					(reference "MX36")
 					(unit 1)
 				)
 			)
@@ -39895,7 +37704,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa347b14-43a1-492f-9d8f-e106e0a85ee1")
-		(property "Reference" "MX92"
+		(property "Reference" "MX89"
 			(at 78.74 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39957,7 +37766,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX92")
+					(reference "MX89")
 					(unit 1)
 				)
 			)
@@ -40055,7 +37864,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "faac10b7-f747-47d0-974d-6d56807c4987")
-		(property "Reference" "MX68"
+		(property "Reference" "MX69"
 			(at 302.26 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40117,7 +37926,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX68")
+					(reference "MX69")
 					(unit 1)
 				)
 			)
@@ -40135,7 +37944,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fcad09f7-75d6-4a51-aa3d-91e4155e991c")
-		(property "Reference" "MX67"
+		(property "Reference" "MX68"
 			(at 281.94 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40197,7 +38006,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX67")
+					(reference "MX68")
 					(unit 1)
 				)
 			)
@@ -40215,7 +38024,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd531b69-d06f-4317-9700-91f2b171dc99")
-		(property "Reference" "D84"
+		(property "Reference" "D82"
 			(at 246.38 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40301,7 +38110,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D84")
+					(reference "D82")
 					(unit 1)
 				)
 			)
@@ -40309,7 +38118,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_solder")
-		(at 358.14 38.1 0)
+		(at 378.46 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40319,8 +38128,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd60a2c9-3652-46e5-bfb9-c62cc9ca3ff5")
-		(property "Reference" "MX15"
-			(at 358.14 30.48 0)
+		(property "Reference" "MX16"
+			(at 378.46 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40330,9 +38139,10 @@
 			)
 		)
 		(property "Value" "MX_SW_solder"
-			(at 358.14 33.02 0)
+			(at 378.46 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40340,7 +38150,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:SW_MX_1u"
-			(at 358.14 38.1 0)
+			(at 378.46 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40351,7 +38161,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 38.1 0)
+			(at 378.46 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40362,7 +38172,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 358.14 38.1 0)
+			(at 378.46 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40381,7 +38191,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX15")
+					(reference "MX16")
 					(unit 1)
 				)
 			)
@@ -40637,7 +38447,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fee43e84-8d6f-4885-b66b-bc3a9f370300")
-		(property "Reference" "D43"
+		(property "Reference" "D44"
 			(at 165.1 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40723,7 +38533,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "D43")
+					(reference "D44")
 					(unit 1)
 				)
 			)
@@ -40835,7 +38645,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 314.96 76.2 0)
+		(at 332.105 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40846,20 +38656,20 @@
 		(fields_autoplaced yes)
 		(uuid "ff1ef6b3-787f-40be-8a22-50a0a2b26950")
 		(property "Reference" "S32"
-			(at 321.31 74.8029 0)
+			(at 332.105 72.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 321.31 77.3429 0)
+			(at 338.455 73.5329 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40867,8 +38677,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_2u"
-			(at 314.96 76.2 0)
+		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
+			(at 332.105 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40879,7 +38689,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 314.96 76.2 0)
+			(at 332.105 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40890,7 +38700,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 314.96 76.2 0)
+			(at 332.105 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40921,7 +38731,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff431ed4-a879-4e85-8228-c1e373ee3a35")
-		(property "Reference" "MX76"
+		(property "Reference" "MX74"
 			(at 78.74 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40983,7 +38793,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX76")
+					(reference "MX74")
 					(unit 1)
 				)
 			)
@@ -41001,7 +38811,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ffdaa6e7-3513-411f-894f-4a80619c7f73")
-		(property "Reference" "MX82"
+		(property "Reference" "MX80"
 			(at 200.66 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41063,7 +38873,7 @@
 		(instances
 			(project "MF80-DASi320"
 				(path "/c9323b67-6e60-43d3-95e0-b7c3373cbf1d"
-					(reference "MX82")
+					(reference "MX80")
 					(unit 1)
 				)
 			)
