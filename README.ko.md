@@ -4,9 +4,9 @@
 
 | 모델 | KiCad | 펌웨어 |
 | --- | --- | --- |
-| **900Than9** | [Rev3](KicadFiles/MF80-900Than9/900Than9.kicad_pro) | [QMK](FirmwareFiles/900than9/readme.md) · [VIA](FirmwareFiles/900than9/via.json) |
+| **MF80-900Than9** | [프로젝트](KicadFiles/MF80-900Than9/MF80-900Than9.kicad_pro) | [QMK](FirmwareFiles/900than9/readme.md) · [VIA](FirmwareFiles/900than9/via.json) |
 | **DASi320** | [프로젝트](KicadFiles/MF80-DASi320/MF80-DASi320.kicad_pro) | — |
-| **Orthodox** | [프로젝트](KicadFiles/MF80-Orthodox/frog_8k_ergodox_pcb.kicad_pro) | [QMK](FirmwareFiles/frogox_tr/readme.md) · [VIA](FirmwareFiles/frogox_tr/via.json) · [릴리스](https://github.com/my-fi-25073/MF80-Orthodox/releases) |
+| **MF80-Orthodox** | [프로젝트](KicadFiles/MF80-Orthodox/MF80-Orthodox.kicad_pro) | [QMK](FirmwareFiles/frogox_tr/readme.md) · [VIA](FirmwareFiles/frogox_tr/via.json) · [릴리스](https://github.com/my-fi-25073/MF80-Orthodox/releases) |
 
 ## 라이선스
 

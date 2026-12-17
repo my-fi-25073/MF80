@@ -3991,7 +3991,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "My-Fi Symbols:Outline"
+		(symbol "My-Fi Symbols:Outline-MF80_JST"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
@@ -4017,7 +4017,7 @@
 					)
 				)
 			)
-			(property "Footprint" "My-Fi Footprints:A87-outline_jst"
+			(property "Footprint" "My-Fi Footprints:Outline-MF80_JST"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4050,7 +4050,7 @@
 					)
 				)
 			)
-			(symbol "Outline_0_1"
+			(symbol "Outline-MF80_JST_0_1"
 				(rectangle
 					(start -2.54 -1.27)
 					(end 2.54 -3.81)
@@ -4065,7 +4065,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "My-Fi Symbols:Outline-A87_usb"
+		(symbol "My-Fi Symbols:Outline-MF80_USB"
 			(pin_names
 				(hide yes)
 			)
@@ -4084,7 +4084,7 @@
 					)
 				)
 			)
-			(property "Value" "Outline-A87_usb"
+			(property "Value" "Outline-MF80_USB"
 				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4094,7 +4094,7 @@
 					)
 				)
 			)
-			(property "Footprint" "My-Fi Footprints:Outline-A87_usb"
+			(property "Footprint" "My-Fi Footprints:Outline-MF80_USB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4127,7 +4127,7 @@
 					)
 				)
 			)
-			(symbol "Outline-A87_usb_0_1"
+			(symbol "Outline-MF80_USB_0_1"
 				(rectangle
 					(start -1.27 1.27)
 					(end 1.27 -19.05)
@@ -4228,7 +4228,7 @@
 					)
 				)
 			)
-			(symbol "Outline-A87_usb_1_1"
+			(symbol "Outline-MF80_USB_1_1"
 				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
@@ -14584,7 +14584,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 264.16 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -14861,7 +14861,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 264.16 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -15013,7 +15013,7 @@
 		)
 	)
 	(symbol
-		(lib_id "My-Fi Symbols:Outline-A87_usb")
+		(lib_id "My-Fi Symbols:Outline-MF80_USB")
 		(at 269.24 257.81 0)
 		(unit 1)
 		(body_style 1)
@@ -15034,7 +15034,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Outline-A87_usb"
+		(property "Value" "Outline-MF80_USB"
 			(at 265.43 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15045,7 +15045,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:Outline-A87_usb"
+		(property "Footprint" "My-Fi Footprints:Outline-MF80_USB"
 			(at 269.24 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -15381,7 +15381,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 101.6 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -15717,7 +15717,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 81.28 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -15821,7 +15821,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 182.88 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -16324,7 +16324,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 304.8 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16428,7 +16428,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 121.92 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16758,7 +16758,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 182.88 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -16942,7 +16942,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 101.6 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -17125,7 +17125,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 304.8 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -17467,7 +17467,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 325.12 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -17648,7 +17648,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 40.64 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -17992,7 +17992,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 223.52 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -18255,7 +18255,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 203.2 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -18599,7 +18599,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 101.6 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -18703,7 +18703,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 40.64 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -18885,7 +18885,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 142.24 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -19960,7 +19960,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 391.16 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -20849,7 +20849,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 60.96 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -21351,7 +21351,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 264.16 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -21578,7 +21578,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 121.92 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -21763,7 +21763,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 370.84 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22020,7 +22020,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 350.52 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -22204,7 +22204,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 243.84 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22399,7 +22399,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 121.92 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -22583,7 +22583,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 203.2 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22767,7 +22767,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 264.16 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -23107,7 +23107,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 142.24 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -23540,7 +23540,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 223.52 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -23964,7 +23964,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 243.84 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -24148,7 +24148,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 121.92 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -24252,7 +24252,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 81.28 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -24677,7 +24677,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 182.88 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -25021,7 +25021,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 284.48 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -25125,7 +25125,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 304.8 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -26400,7 +26400,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 81.28 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -26584,7 +26584,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 40.64 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -26688,7 +26688,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 325.12 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -26792,7 +26792,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 81.28 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -26896,7 +26896,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 101.6 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -27000,7 +27000,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 87.63 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -27184,7 +27184,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 162.56 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -27288,7 +27288,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 101.6 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -27392,7 +27392,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 370.84 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -27670,7 +27670,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 81.28 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -27774,7 +27774,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 243.84 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28112,7 +28112,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 203.2 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28216,7 +28216,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 182.88 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -28320,7 +28320,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 40.64 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -28583,7 +28583,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 162.56 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28767,7 +28767,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 264.16 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -28951,7 +28951,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 121.92 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -29137,7 +29137,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 304.8 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -29321,7 +29321,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 391.16 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -29425,7 +29425,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 325.12 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -29529,7 +29529,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 325.12 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -29633,7 +29633,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 40.64 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -29897,7 +29897,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 391.16 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -30001,7 +30001,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 182.88 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -30341,7 +30341,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 182.88 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -30605,7 +30605,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 325.12 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -30709,7 +30709,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 284.48 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -30813,7 +30813,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 223.52 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -32134,7 +32134,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 142.24 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -32238,7 +32238,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 304.8 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -32813,7 +32813,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 60.96 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -32997,7 +32997,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 284.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -33830,7 +33830,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 162.56 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -33934,7 +33934,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 284.48 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -34038,7 +34038,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 162.56 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -34218,7 +34218,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 142.24 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -34557,7 +34557,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 391.16 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -34661,7 +34661,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -34922,7 +34922,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 60.96 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -35106,7 +35106,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 350.52 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -35285,7 +35285,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 142.24 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -35469,7 +35469,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -35573,7 +35573,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 350.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -35837,7 +35837,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 370.84 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -35941,7 +35941,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 370.84 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -36045,7 +36045,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 370.84 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -36149,7 +36149,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 203.2 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -36569,7 +36569,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 284.48 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -37075,7 +37075,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 203.2 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -37339,7 +37339,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 350.52 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -38046,7 +38046,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 243.84 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -38469,7 +38469,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 162.56 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -38573,7 +38573,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "My-Fi Footprints:D_SOD-323_HandSoldering"
 			(at 223.52 72.39 0)
 			(hide yes)
 			(show_name no)

@@ -525,7 +525,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "frog_8k_ergodox_pcb.kicad_pro",
+    "filename": "MF80-Orthodox.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -679,9 +679,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "frog_8k_ergodox_pcb.kicad_sch",
+        "filename": "MF80-Orthodox.kicad_sch",
         "name": "frog_8k_ergodox_pcb",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "34ddd234-11af-4a66-9186-ea72bce9a0a9"
       }
     ],
     "used_designators": "",
@@ -690,7 +690,7 @@
   "sheets": [
     [
       "34ddd234-11af-4a66-9186-ea72bce9a0a9",
-      "루트"
+      "frog_8k_ergodox_pcb"
     ]
   ],
   "text_variables": {},
