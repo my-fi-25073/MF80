@@ -16,6 +16,12 @@
         "rows": ["A13", "B9", "B8", "B7", "B6", "B5"],
         "cols": ["A10", "A9", "A8", "B15", "B14", "B13", "B12", "B11", "B10", "B2", "B1", "B0", "A3", "A14", "A15", "B3", "B4"]
     },
+    "indicators": {
+        "num_lock": "F1",
+        "scroll_lock": "F0",
+        "caps_lock": "A0",
+        "on_state": 1
+    },
     "processor": "STM32F072",
     "url": "https://github.com/my-fi-25073",
     "usb": {
