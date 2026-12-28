@@ -1,11 +1,9 @@
 # [MF80-DASi320](../../README.md)
 
-**English** · [한국어](README.ko.md)
-
 ## [Layout](../../layouts/MF80-DASi320/README.md)
 
-[![MF80-DASi320 Multi-Layout](../../layouts/MF80-DASi320/multi-layout.png)](../../layouts/MF80-DASi320/multi-layout.json)
+[![MF80-DASi320 layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@9f5d736b70012eb756b3d33a53d89e40f30b0282/layouts/MF80-DASi320/multi-layout.png)](../../layouts/MF80-DASi320/multi-layout.json)
 
 ## Render
 
-![MF80-DASi320 front, back and angled views](../../images/MF80-DASi320-render.png)
+![MF80-DASi320 PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@9f5d736b70012eb756b3d33a53d89e40f30b0282/images/MF80-DASi320-render.png)
