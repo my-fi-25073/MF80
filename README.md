@@ -1,16 +1,15 @@
 # MF80
 
-[한국어](README.ko.md)
+**English** · [한국어](README.ko.md)
 
-| Model | KiCad | Firmware |
-| --- | --- | --- |
-| **900Than9** | [Rev3](KicadFiles/MF80-900Than9/900Than9.kicad_pro) | [QMK](FirmwareFiles/900than9/readme.md) · [VIA](FirmwareFiles/900than9/via.json) |
-| **DASi320** | [Project](KicadFiles/MF80-DASi320/MF80-DASi320.kicad_pro) | — |
-| **Orthodox** | [Project](KicadFiles/MF80-Orthodox/frog_8k_ergodox_pcb.kicad_pro) | [QMK](FirmwareFiles/frogox_tr/readme.md) · [VIA](FirmwareFiles/frogox_tr/via.json) · [Releases](https://github.com/my-fi-25073/MF80-Orthodox/releases) |
+MF series PCBs are designed to hold switches securely in plateless builds and fit most keyboards that share the same layout.
 
-## Licenses
+| Model | Layout | PCB |
+| :--- | :--- | :---: |
+| [**MF80-900Than9**](KicadFiles/MF80-900Than9/README.md) | 18.25U · TKL | [<img src="images/MF80-900Than9.png" alt="MF80-900Than9 PCB, front view" width="300">](KicadFiles/MF80-900Than9/README.md) |
+| [**MF80-DASi320**](KicadFiles/MF80-DASi320/README.md) | 18.25U · TKL | [<img src="images/MF80-DASi320.png" alt="MF80-DASi320 PCB, front view" width="300">](KicadFiles/MF80-DASi320/README.md) |
+| [**MF80-Orthodox**](KicadFiles/MF80-Orthodox/README.md) | 18.25U · PMW3360 | [<img src="images/MF80-Orthodox.png" alt="MF80-Orthodox PCB, front view" width="300">](KicadFiles/MF80-Orthodox/README.md) |
 
-- Original hardware designs by MYFI — [MIT](LICENSE)
-- QMK firmware — [GNU GPL and file notices](FirmwareFiles/LICENSE.md)
+[Original hardware designs by MYFI · MIT](LICENSE)　 [QMK firmware · GNU GPL and file notices](FirmwareFiles/LICENSE.md)
 
 Third-party materials retain their own licenses.
