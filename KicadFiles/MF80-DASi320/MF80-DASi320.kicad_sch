@@ -14080,7 +14080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/56ee7a8aaa8e7d5af9b0640b00fc6bb3.pdf?productCode=C2894897"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948"
 			(at 364.49 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -14102,7 +14102,7 @@
 				)
 			)
 		)
-		(property "MPN" "HC-TYPE-C-16P-01A"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 360.68 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -14113,8 +14113,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HCTL" (at 360.68 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C2894897" (at 360.68 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Korean Hroparts Elec" (at 360.68 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C165948" (at 360.68 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Package" "USB Type-C 16P" (at 360.68 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Rating" "20V" (at 360.68 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "B7"
@@ -16821,7 +16821,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/61b8a52ad9f6bbda0838948a03e436a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1538.pdf"
 			(at 151.13 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -16843,9 +16843,9 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics" (at 151.13 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "CL05B472KB5NNNC" (at 151.13 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C84705" (at 151.13 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "FH" (at 151.13 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0402B472K500NT" (at 151.13 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C1538" (at 151.13 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 151.13 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Rating" "50V X7R" (at 151.13 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
@@ -25177,7 +25177,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3ac5aea2c6d0ef59e7c328983fdc1e52.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C26083.pdf"
 			(at 151.13 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -25199,9 +25199,9 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY" (at 151.13 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "CRCW04021M00FKED" (at 151.13 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C482082" (at 151.13 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "UNI-ROYAL" (at 151.13 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0402WGF1004TCE" (at 151.13 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C26083" (at 151.13 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 151.13 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Rating" "1%" (at 151.13 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
@@ -31844,7 +31844,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C15195.pdf"
 			(at 187.96 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -31867,8 +31867,8 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics" (at 187.96 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "CL05B103MB5NNNC" (at 187.96 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C730430" (at 187.96 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05B103KB5NNNC" (at 187.96 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C15195" (at 187.96 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 187.96 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Rating" "50V X7R" (at 187.96 252.73 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
@@ -32016,7 +32016,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23733.pdf"
 			(at 179.07 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -32039,8 +32039,8 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics" (at 179.07 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "CL05A475KP5NRNC" (at 179.07 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C368809" (at 179.07 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05A475MP5NRNC" (at 179.07 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C23733" (at 179.07 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 179.07 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Rating" "10V X5R" (at 179.07 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
@@ -32102,7 +32102,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23733.pdf"
 			(at 148.59 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -32125,8 +32125,8 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics" (at 148.59 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "CL05A475KP5NRNC" (at 148.59 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C368809" (at 148.59 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL05A475MP5NRNC" (at 148.59 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C23733" (at 148.59 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 148.59 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Rating" "10V X5R" (at 148.59 273.05 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
@@ -32405,7 +32405,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/56ee7a8aaa8e7d5af9b0640b00fc6bb3.pdf?productCode=C2894897"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948"
 			(at 321.31 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -32427,7 +32427,7 @@
 				)
 			)
 		)
-		(property "MPN" "HC-TYPE-C-16P-01A"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 317.5 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -32438,8 +32438,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HCTL" (at 317.5 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C2894897" (at 317.5 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Korean Hroparts Elec" (at 317.5 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C165948" (at 317.5 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Package" "USB Type-C 16P" (at 317.5 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Rating" "20V" (at 317.5 219.71 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "B7"
@@ -33344,7 +33344,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9d9b76789af5b670db8e123c61b358b0.pdf"
+		(property "Datasheet" "https://product.torexsemi.com/system/files/series/xc6206.pdf"
 			(at 237.49 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -33366,7 +33366,7 @@
 				)
 			)
 		)
-		(property "MPN" "XC6206P332MR"
+		(property "MPN" "XC6206P332MR-G"
 			(at 237.49 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -33377,10 +33377,10 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HXY MOSFET" (at 237.49 261.62 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C5148692" (at 237.49 261.62 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "TOREX" (at 237.49 261.62 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C5446" (at 237.49 261.62 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Package" "SOT-23" (at 237.49 261.62 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Rating" "3.3V 300mA" (at 237.49 261.62 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Rating" "3.3V 200mA" (at 237.49 261.62 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "f6736e93-86b2-401c-b653-071a8ff72f8c")
 		)
