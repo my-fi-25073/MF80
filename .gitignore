@@ -29,11 +29,18 @@ keyautoplace.log
 fabrication-toolkit-options.json
 production/
 
+# Firmware binaries
+*.[bB][iI][nN]
+*.[hH][eE][xX]
+*.[uU][fF]2
+*.[dD][fF][uU]
+*.[eE][eE][pP]
+
 # Build intermediates and Python caches
 .build/
 *.o
 *.d
-*.elf
+*.[eE][lL][fF]
 *.map
 __pycache__/
 *.pyc
