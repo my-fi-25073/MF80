@@ -262,6 +262,10 @@
           ""
         ],
         [
+          "hole_clearance|220262500|125012500|63e5fe09-b1ab-4c23-a214-d46098d81c31|c86c9c02-44ca-4587-86a0-b0f59d3a9296",
+          "registered 86fe5f9b9352 MX102/MX101 · 현행 PTH/NPTH UUID 순서 및 택일 검증"
+        ],
+        [
           "hole_clearance|220262500|125012500|c86c9c02-44ca-4587-86a0-b0f59d3a9296|63e5fe09-b1ab-4c23-a214-d46098d81c31",
           ""
         ],
@@ -272,6 +276,10 @@
         [
           "hole_clearance|25000000|105962500|d4e51d65-f3e5-4ef2-94b5-9916bcf4b858|f1954d95-55c6-41b7-97c6-5432ad653be9",
           ""
+        ],
+        [
+          "hole_clearance|25000000|105962500|f1954d95-55c6-41b7-97c6-5432ad653be9|d4e51d65-f3e5-4ef2-94b5-9916bcf4b858",
+          "registered 3a08cca8e09f MX72/MX71 · 현행 PTH/NPTH UUID 순서 및 택일 검증"
         ],
         [
           "hole_clearance|27381250|86912500|28f01639-6f3b-4cca-86d6-dfb79b8e81ea|a6d7dc19-b5c1-4c56-b1c3-331c527af4ff",
@@ -286,12 +294,20 @@
           "registered b80afe371072 MX51 / S69 · 현행 형상 및 택일 실장 대조 선택 MX와 스테빌라이저"
         ],
         [
+          "hole_clearance|291700000|78657500|8fdd7646-f08f-4202-ac84-65038821624a|ed5d88e1-be3f-4528-b539-9c189ce0fed5",
+          "registered e43cf3da770c MX70/S69 · 현행 PTH/NPTH UUID 순서 및 택일 검증"
+        ],
+        [
           "hole_clearance|291700000|78657500|ed5d88e1-be3f-4528-b539-9c189ce0fed5|312919f1-0995-4cc0-8e79-106208e98d0f",
           ""
         ],
         [
           "hole_clearance|291700000|78657500|ed5d88e1-be3f-4528-b539-9c189ce0fed5|8fdd7646-f08f-4202-ac84-65038821624a",
           ""
+        ],
+        [
+          "hole_clearance|294081250|41827500|48ff9593-6a8e-4a7a-b2f9-b667d5b1fdb8|9b7106ab-ab93-44e1-8323-d33a04e977bb",
+          "registered b0f02d4e86f1 MX33/S32 · 현행 PTH/NPTH UUID 순서 및 택일 검증"
         ],
         [
           "hole_clearance|294081250|41827500|9b7106ab-ab93-44e1-8323-d33a04e977bb|48ff9593-6a8e-4a7a-b2f9-b667d5b1fdb8",
@@ -304,6 +320,10 @@
         [
           "hole_clearance|46431250|105962500|a2e659d4-19e1-401e-bf3e-427939f54dd5|f2a95d5d-be81-418f-82ff-70fd0813078c",
           ""
+        ],
+        [
+          "hole_clearance|48812500|98977500|1cace4d2-a1d9-4be5-bc0b-03470ed72544|292f0ce8-dd5f-4c22-9141-4de59fd10591",
+          "registered 9bbac6fb82d6 MX74/S73 · 현행 PTH/NPTH UUID 순서 및 택일 검증"
         ],
         [
           "hole_clearance|48812500|98977500|292f0ce8-dd5f-4c22-9141-4de59fd10591|1cace4d2-a1d9-4be5-bc0b-03470ed72544",
@@ -1281,7 +1301,7 @@
           "solder_mask_bridge|73101250|123742500|6e932874-5c92-488e-9c87-73b6184261c6|9b2430dc-62bb-4d6c-97da-fee0d6209e16",
           ""
         ]
-      ,["hole_clearance|220262500|125012500|63e5fe09-b1ab-4c23-a214-d46098d81c31|c86c9c02-44ca-4587-86a0-b0f59d3a9296","registered 86fe5f9b9352 MX102/MX101 · 현행 PTH/NPTH UUID 순서 및 택일 검증"],["hole_clearance|25000000|105962500|f1954d95-55c6-41b7-97c6-5432ad653be9|d4e51d65-f3e5-4ef2-94b5-9916bcf4b858","registered 3a08cca8e09f MX72/MX71 · 현행 PTH/NPTH UUID 순서 및 택일 검증"],["hole_clearance|291700000|78657500|8fdd7646-f08f-4202-ac84-65038821624a|ed5d88e1-be3f-4528-b539-9c189ce0fed5","registered e43cf3da770c MX70/S69 · 현행 PTH/NPTH UUID 순서 및 택일 검증"],["hole_clearance|294081250|41827500|48ff9593-6a8e-4a7a-b2f9-b667d5b1fdb8|9b7106ab-ab93-44e1-8323-d33a04e977bb","registered b0f02d4e86f1 MX33/S32 · 현행 PTH/NPTH UUID 순서 및 택일 검증"],["hole_clearance|48812500|98977500|1cace4d2-a1d9-4be5-bc0b-03470ed72544|292f0ce8-dd5f-4c22-9141-4de59fd10591","registered 9bbac6fb82d6 MX74/S73 · 현행 PTH/NPTH UUID 순서 및 택일 검증"]],
+      ],
       "meta": {
         "version": 2
       },
