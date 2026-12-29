@@ -6,4 +6,4 @@
 
 ## Render
 
-![MF80-Orthodox PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@3e02dcdec55f809e04def948bb9716fa668e3b29/images/MF80-Orthodox-render.png)
+![MF80-Orthodox PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@6691d74120c16623168f1080791bbc39189bbe7b/images/MF80-Orthodox-render.png)
