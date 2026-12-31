@@ -1,4 +1,4 @@
-# MF80-SuperSaver firmware
+# MF80-CUTLine firmware
 
 [VIA](via.json) · [Default keymap](keymaps/default/keymap.c) · [VIA keymap](keymaps/via/keymap.c)
 
@@ -18,11 +18,11 @@ COL15–17 serve the 13 navigation keys. After you snap the block off, set **Nav
 
 ## QMK
 
-`qmk_userspace/keyboards/myfi/mf80_supersaver/`
+`qmk_userspace/keyboards/myfi/mf80_cutline/`
 
 ```sh
-qmk compile -kb myfi/mf80_supersaver -km default
-qmk compile -kb myfi/mf80_supersaver -km via
+qmk compile -kb myfi/mf80_cutline -km default
+qmk compile -kb myfi/mf80_cutline -km via
 ```
 
 Flash the `via` build, then load [via.json](via.json) in VIA.
