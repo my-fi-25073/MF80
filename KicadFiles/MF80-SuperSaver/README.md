@@ -6,7 +6,7 @@
 
 ## Snap off the navigation block
 
-Skip this to keep the 18.25U board. Removing the block leaves a 15U board that connects USB through its own JST connector (J1) or the Pico-EZmate connector (J5).
+Skip this to keep the 18U board. Removing the block leaves a 15U board that connects USB through its own JST connector (J1) or the Pico-EZmate connector (J5).
 
 1. Unplug USB and cut all three jumpers on the back: **VBUS**, **D-** and **D+**.
 2. If the JST connector on the navigation block (J3) is soldered, remove it first. It sits across the break line.
