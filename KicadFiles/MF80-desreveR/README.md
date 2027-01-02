@@ -2,7 +2,7 @@
 
 ## [Layout](../../layouts/MF80-desreveR/README.md)
 
-[![MF80-desreveR layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@e2f000c56e25c315d2a7a52e403fd98389d9c5df/layouts/MF80-desreveR/multi-layout.png)](../../layouts/MF80-desreveR/multi-layout.json)
+[![MF80-desreveR layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@f14bfcac6d269dc5188725f9340b7f6f9da477ff/layouts/MF80-desreveR/multi-layout.png)](../../layouts/MF80-desreveR/multi-layout.json)
 
 ## Indicators
 
