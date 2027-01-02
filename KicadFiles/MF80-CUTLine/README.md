@@ -2,7 +2,7 @@
 
 ## [Layout](../../layouts/MF80-CUTLine/README.md)
 
-[![MF80-CUTLine layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@f66414e0a24ed68d93d9e5d58889c1abd4893a94/layouts/MF80-CUTLine/multi-layout.png)](../../layouts/MF80-CUTLine/multi-layout.json)
+[![MF80-CUTLine layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@4ed2f83ade92ef3b7e4d0bfc226e7e3e525eeea8/layouts/MF80-CUTLine/multi-layout.png)](../../layouts/MF80-CUTLine/multi-layout.json)
 
 CUTLine is named after its break line. The front artwork spells **CUTLINE**, and the line you snap forms the upright of the L: **CUT** stays on the main board, and the foot of the L and **INE** come off with the navigation block.
 
