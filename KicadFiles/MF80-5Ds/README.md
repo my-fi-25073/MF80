@@ -2,7 +2,7 @@
 
 ## [Layout](../../layouts/MF80-5Ds/README.md)
 
-[![MF80-5Ds layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@6faf57144946e83c768043914b26146df96fcd87/layouts/MF80-5Ds/multi-layout.png)](../../layouts/MF80-5Ds/multi-layout.json)
+[![MF80-5Ds layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF80@a8ac1cf5a8a2eb6e7102e8377c810dcc8855f16a/layouts/MF80-5Ds/multi-layout.png)](../../layouts/MF80-5Ds/multi-layout.json)
 
 ## Render
 
